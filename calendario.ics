@@ -5221,7 +5221,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Golden State Warriors Gold
 DTSTART:20260704T023000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127471322600002
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/1322600002?p
@@ -5236,7 +5236,7 @@ BEGIN:VEVENT
 SUMMARY:Miami Heat @ Los Angeles Lakers
 DTSTART:20260705T203000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127471322600006
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/1322600006?p
@@ -5251,7 +5251,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ San Antonio Spurs
 DTSTART:20260706T233000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127471322600009
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/1322600009?p
@@ -5266,7 +5266,7 @@ BEGIN:VEVENT
 SUMMARY:Oklahoma City Thunder @ Los Angeles Lakers
 DTSTART:20260711T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127471522600014
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/1522600014?p
@@ -5280,7 +5280,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Dallas Mavericks
 DTSTART:20260712T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127471522600023
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/1522600023?p
@@ -5294,7 +5294,7 @@ BEGIN:VEVENT
 SUMMARY:LA Clippers @ Los Angeles Lakers
 DTSTART:20260715T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127471522600045
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/1522600045?p
@@ -5308,7 +5308,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Chicago Bulls
 DTSTART:20260716T220000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127471522600056
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/1522600056?p
@@ -5323,7 +5323,7 @@ BEGIN:VEVENT
 SUMMARY:Golden State Warriors @ Los Angeles Lakers
 DTSTART:20260719T003000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127471522600071
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/1522600071?p
@@ -5338,7 +5338,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Sacramento Kings
 DTSTART:20261006T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470012600028
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0012600028?p
@@ -5354,7 +5354,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Golden State Warriors
 DTSTART:20261007T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470012600010
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0012600010?p
@@ -5370,7 +5370,7 @@ BEGIN:VEVENT
 SUMMARY:Sacramento Kings @ Los Angeles Lakers
 DTSTART:20261009T023000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470012600036
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0012600036?p
@@ -5389,7 +5389,7 @@ BEGIN:VEVENT
 SUMMARY:Golden State Warriors @ Los Angeles Lakers
 DTSTART:20261014T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470012600048
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0012600048?p
@@ -5406,7 +5406,7 @@ BEGIN:VEVENT
 SUMMARY:Denver Nuggets @ Los Angeles Lakers
 DTSTART:20261017T023000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470012600063
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0012600063?p
@@ -5425,7 +5425,7 @@ BEGIN:VEVENT
 SUMMARY:Golden State Warriors @ Los Angeles Lakers
 DTSTART:20261022T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600005
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600005?p
@@ -5443,7 +5443,7 @@ BEGIN:VEVENT
 SUMMARY:LA Clippers @ Los Angeles Lakers
 DTSTART:20261024T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600102
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600102?p
@@ -5462,7 +5462,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Utah Jazz
 DTSTART:20261025T210000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600112
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600112?p
@@ -5478,7 +5478,7 @@ BEGIN:VEVENT
 SUMMARY:Portland Trail Blazers @ Los Angeles Lakers
 DTSTART:20261028T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600131
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600131?p
@@ -5497,7 +5497,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ LA Clippers
 DTSTART:20261029T023000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600143
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600143?p
@@ -5513,7 +5513,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Golden State Warriors
 DTSTART:20261031T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600023
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600023?p
@@ -5528,7 +5528,7 @@ BEGIN:VEVENT
 SUMMARY:Toronto Raptors @ Los Angeles Lakers
 DTSTART:20261102T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600157
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600157?p
@@ -5547,7 +5547,7 @@ BEGIN:VEVENT
 SUMMARY:Miami Heat @ Los Angeles Lakers
 DTSTART:20261103T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600172
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600172?p
@@ -5566,7 +5566,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Sacramento Kings
 DTSTART:20261105T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600185
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600185?p
@@ -5582,7 +5582,7 @@ BEGIN:VEVENT
 SUMMARY:Portland Trail Blazers @ Los Angeles Lakers
 DTSTART:20261107T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600032
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600032?p
@@ -5601,7 +5601,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Detroit Pistons
 DTSTART:20261108T230000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600197
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600197?p
@@ -5617,7 +5617,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Atlanta Hawks
 DTSTART:20261110T000000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600203
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600203?p
@@ -5633,7 +5633,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Milwaukee Bucks
 DTSTART:20261112T010000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600222
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600222?p
@@ -5649,7 +5649,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Phoenix Suns
 DTSTART:20261115T210000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600237
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600237?p
@@ -5665,7 +5665,7 @@ BEGIN:VEVENT
 SUMMARY:Charlotte Hornets @ Los Angeles Lakers
 DTSTART:20261118T040000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600256
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600256?p
@@ -5684,7 +5684,7 @@ BEGIN:VEVENT
 SUMMARY:Utah Jazz @ Los Angeles Lakers
 DTSTART:20261119T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600268
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600268?p
@@ -5703,7 +5703,7 @@ BEGIN:VEVENT
 SUMMARY:Sacramento Kings @ Los Angeles Lakers
 DTSTART:20261121T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600051
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600051?p
@@ -5722,7 +5722,7 @@ BEGIN:VEVENT
 SUMMARY:Utah Jazz @ Los Angeles Lakers
 DTSTART:20261124T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600295
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600295?p
@@ -5741,7 +5741,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ San Antonio Spurs
 DTSTART:20261128T023000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600071
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600071?p
@@ -5756,7 +5756,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Memphis Grizzlies
 DTSTART:20261129T210000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600302
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600302?p
@@ -5772,7 +5772,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Houston Rockets
 DTSTART:20261201T003000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600315
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600315?p
@@ -5788,7 +5788,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ New Orleans Pelicans
 DTSTART:20261203T010000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600332
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600332?p
@@ -5804,7 +5804,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Oklahoma City Thunder
 DTSTART:20261207T000000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022601210
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022601210?p
@@ -5820,17 +5820,17 @@ BEGIN:VEVENT
 SUMMARY:Utah Jazz @ Los Angeles Lakers
 DTSTART:20261211T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022601224
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022601224?p
  artnerRef=Lakers&platform=web&surface=schedule\n- Spectrum SportsNet+\n- S
  pectrum SportsNet\n- KJZZ\n- Jazz+\n\nListen to This Game:\n- ESPN LA 710/
- 980 KFWB\n- KSL 97.5 FM / S: KTUB\n\nFollow this game on NBA.com: https://
- www.nba.com/lakers/game/0022601224\n\nGet Tickets: https://www.ticketmaste
- r.com/event/2C00650CC3920E16?brand=lakers&artistid=805962&wt.mc_id=NBA_TEA
- M_LAL_SCHED_PG_GM11&utm_source=NBA.com&utm_medium=client_PM&utm_campaign=N
- BA_TEAM_LAL&utm_content=SCHED_PG_GM11\n
+ 980 KFWB\n\nFollow this game on NBA.com: https://www.nba.com/lakers/game/0
+ 022601224\n\nGet Tickets: https://www.ticketmaster.com/event/2C00650CC3920
+ E16?brand=lakers&artistid=805962&wt.mc_id=NBA_TEAM_LAL_SCHED_PG_GM11&utm_s
+ ource=NBA.com&utm_medium=client_PM&utm_campaign=NBA_TEAM_LAL&utm_content=S
+ CHED_PG_GM11\n
 LOCATION:Crypto.com Arena - Los Angeles\, CA
 TRANSP:TRANSPARENT
 URL:https://www.nba.com/lakers
@@ -5839,7 +5839,7 @@ BEGIN:VEVENT
 SUMMARY:New Orleans Pelicans @ Los Angeles Lakers
 DTSTART:20261215T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600365
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600365?p
@@ -5858,7 +5858,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Minnesota Timberwolves
 DTSTART:20261217T023000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600380
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600380?p
@@ -5874,7 +5874,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Minnesota Timberwolves
 DTSTART:20261219T010000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600393
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600393?p
@@ -5890,7 +5890,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Denver Nuggets
 DTSTART:20261220T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600399
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600399?p
@@ -5906,7 +5906,7 @@ BEGIN:VEVENT
 SUMMARY:Indiana Pacers @ Los Angeles Lakers
 DTSTART:20261222T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600418
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600418?p
@@ -5925,7 +5925,7 @@ BEGIN:VEVENT
 SUMMARY:Denver Nuggets @ Los Angeles Lakers
 DTSTART:20261224T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600435
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600435?p
@@ -5944,7 +5944,7 @@ BEGIN:VEVENT
 SUMMARY:Philadelphia 76ers @ Los Angeles Lakers
 DTSTART:20261225T220000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600012
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600012?p
@@ -5962,7 +5962,7 @@ BEGIN:VEVENT
 SUMMARY:Memphis Grizzlies @ Los Angeles Lakers
 DTSTART:20261228T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600457
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600457?p
@@ -5981,7 +5981,7 @@ BEGIN:VEVENT
 SUMMARY:Houston Rockets @ Los Angeles Lakers
 DTSTART:20261230T033000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600470
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600470?p
@@ -6000,7 +6000,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ New Orleans Pelicans
 DTSTART:20270101T010000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600483
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600483?p
@@ -6016,7 +6016,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Chicago Bulls
 DTSTART:20270103T010000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600497
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600497?p
@@ -6032,7 +6032,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Toronto Raptors
 DTSTART:20270104T000000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600505
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600505?p
@@ -6048,7 +6048,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Washington Wizards
 DTSTART:20270106T000000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600519
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600519?p
@@ -6064,7 +6064,7 @@ BEGIN:VEVENT
 SUMMARY:Boston Celtics @ Los Angeles Lakers
 DTSTART:20270108T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600540
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600540?p
@@ -6083,7 +6083,7 @@ BEGIN:VEVENT
 SUMMARY:Detroit Pistons @ Los Angeles Lakers
 DTSTART:20270109T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600548
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600548?p
@@ -6102,7 +6102,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ LA Clippers
 DTSTART:20270112T033000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600569
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600569?p
@@ -6118,7 +6118,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Portland Trail Blazers
 DTSTART:20270114T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600584
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600584?p
@@ -6134,7 +6134,7 @@ BEGIN:VEVENT
 SUMMARY:Orlando Magic @ Los Angeles Lakers
 DTSTART:20270115T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600591
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600591?p
@@ -6153,7 +6153,7 @@ BEGIN:VEVENT
 SUMMARY:Milwaukee Bucks @ Los Angeles Lakers
 DTSTART:20270118T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600613
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600613?p
@@ -6172,7 +6172,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Sacramento Kings
 DTSTART:20270120T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600623
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600623?p
@@ -6188,7 +6188,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Golden State Warriors
 DTSTART:20270122T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600637
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600637?p
@@ -6203,7 +6203,7 @@ BEGIN:VEVENT
 SUMMARY:Sacramento Kings @ Los Angeles Lakers
 DTSTART:20270123T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600647
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600647?p
@@ -6222,7 +6222,7 @@ BEGIN:VEVENT
 SUMMARY:Washington Wizards @ Los Angeles Lakers
 DTSTART:20270124T210000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600657
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600657?p
@@ -6241,7 +6241,7 @@ BEGIN:VEVENT
 SUMMARY:Oklahoma City Thunder @ Los Angeles Lakers
 DTSTART:20270127T040000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600676
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600676?p
@@ -6260,14 +6260,14 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Indiana Pacers
 DTSTART:20270129T000000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600686
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600686?p
  artnerRef=Lakers&platform=web&surface=schedule\n- Spectrum SportsNet+\n- S
- pectrum SportsNet\n- WXIN FOX 59/DAZN-IND\n\nListen to This Game:\n- ESPN 
- LA 710/980 KFWB\n- 93.5/107.5 The Fan\n\nFollow this game on NBA.com: http
- s://www.nba.com/lakers/game/0022600686\n
+ pectrum SportsNet\n- DAZN-IND\n\nListen to This Game:\n- ESPN LA 710/980 K
+ FWB\n- 93.5/107.5 The Fan\n\nFollow this game on NBA.com: https://www.nba.
+ com/lakers/game/0022600686\n
 LOCATION:Gainbridge Fieldhouse - Indianapolis\, IN
 TRANSP:TRANSPARENT
 URL:https://www.nba.com/lakers
@@ -6276,7 +6276,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ New York Knicks
 DTSTART:20270131T013000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600706
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600706?p
@@ -6291,7 +6291,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Charlotte Hornets
 DTSTART:20270201T000000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600713
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600713?p
@@ -6307,7 +6307,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Boston Celtics
 DTSTART:20270203T010000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600726
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600726?p
@@ -6323,7 +6323,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Brooklyn Nets
 DTSTART:20270205T003000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600738
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600738?p
@@ -6339,7 +6339,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ San Antonio Spurs
 DTSTART:20270207T013000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600760
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600760?p
@@ -6354,7 +6354,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Phoenix Suns
 DTSTART:20270209T023000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600776
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600776?p
@@ -6370,7 +6370,7 @@ BEGIN:VEVENT
 SUMMARY:LA Clippers @ Los Angeles Lakers
 DTSTART:20270211T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600793
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600793?p
@@ -6389,7 +6389,7 @@ BEGIN:VEVENT
 SUMMARY:Denver Nuggets @ Los Angeles Lakers
 DTSTART:20270213T033000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600808
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600808?p
@@ -6408,7 +6408,7 @@ BEGIN:VEVENT
 SUMMARY:Chicago Bulls @ Los Angeles Lakers
 DTSTART:20270217T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600829
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600829?p
@@ -6427,7 +6427,7 @@ BEGIN:VEVENT
 SUMMARY:Houston Rockets @ Los Angeles Lakers
 DTSTART:20270219T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600847
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600847?p
@@ -6446,7 +6446,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Denver Nuggets
 DTSTART:20270227T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600864
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600864?p
@@ -6462,7 +6462,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Dallas Mavericks
 DTSTART:20270228T203000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600873
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600873?p
@@ -6477,7 +6477,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Orlando Magic
 DTSTART:20270303T000000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600888
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600888?p
@@ -6493,7 +6493,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Philadelphia 76ers
 DTSTART:20270305T000000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600905
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600905?p
@@ -6509,7 +6509,7 @@ BEGIN:VEVENT
 SUMMARY:Oklahoma City Thunder @ Los Angeles Lakers
 DTSTART:20270307T013000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600922
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600922?p
@@ -6527,7 +6527,7 @@ BEGIN:VEVENT
 SUMMARY:Brooklyn Nets @ Los Angeles Lakers
 DTSTART:20270308T033000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600929
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600929?p
@@ -6546,7 +6546,7 @@ BEGIN:VEVENT
 SUMMARY:New York Knicks @ Los Angeles Lakers
 DTSTART:20270312T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600960
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600960?p
@@ -6565,7 +6565,7 @@ BEGIN:VEVENT
 SUMMARY:Cleveland Cavaliers @ Los Angeles Lakers
 DTSTART:20270313T030000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600967
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600967?p
@@ -6584,7 +6584,7 @@ BEGIN:VEVENT
 SUMMARY:Golden State Warriors @ Los Angeles Lakers
 DTSTART:20270315T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600982
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600982?p
@@ -6602,7 +6602,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Portland Trail Blazers
 DTSTART:20270317T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022600996
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022600996?p
@@ -6618,7 +6618,7 @@ BEGIN:VEVENT
 SUMMARY:Phoenix Suns @ Los Angeles Lakers
 DTSTART:20270318T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022601004
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022601004?p
@@ -6637,7 +6637,7 @@ BEGIN:VEVENT
 SUMMARY:Atlanta Hawks @ Los Angeles Lakers
 DTSTART:20270320T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022601019
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022601019?p
@@ -6656,7 +6656,7 @@ BEGIN:VEVENT
 SUMMARY:Dallas Mavericks @ Los Angeles Lakers
 DTSTART:20270322T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022601034
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022601034?p
@@ -6674,7 +6674,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Miami Heat
 DTSTART:20270324T000000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022601045
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022601045?p
@@ -6691,7 +6691,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Cleveland Cavaliers
 DTSTART:20270325T230000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022601060
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022601060?p
@@ -6707,7 +6707,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Houston Rockets
 DTSTART:20270328T190000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022601082
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022601082?p
@@ -6723,7 +6723,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Memphis Grizzlies
 DTSTART:20270331T000000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022601100
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022601100?p
@@ -6739,7 +6739,7 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers @ Oklahoma City Thunder
 DTSTART:20270402T013000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022601116
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022601116?p
@@ -6755,7 +6755,7 @@ BEGIN:VEVENT
 SUMMARY:San Antonio Spurs @ Los Angeles Lakers
 DTSTART:20270405T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022601143
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022601143?p
@@ -6773,7 +6773,7 @@ BEGIN:VEVENT
 SUMMARY:Dallas Mavericks @ Los Angeles Lakers
 DTSTART:20270407T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022601155
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022601155?p
@@ -6792,7 +6792,7 @@ BEGIN:VEVENT
 SUMMARY:Minnesota Timberwolves @ Los Angeles Lakers
 DTSTART:20270408T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022601165
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022601165?p
@@ -6811,7 +6811,7 @@ BEGIN:VEVENT
 SUMMARY:Minnesota Timberwolves @ Los Angeles Lakers
 DTSTART:20270410T020000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022601183
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022601183?p
@@ -6830,7 +6830,7 @@ BEGIN:VEVENT
 SUMMARY:Phoenix Suns @ Los Angeles Lakers
 DTSTART:20270412T003000Z
 DURATION:PT3H
-DTSTAMP:20261206T004404Z
+DTSTAMP:20261201T100404Z
 UID:nba@16106127470022601200
 DESCRIPTION:Los Angeles Lakers Schedule\n===========================\n\nWa
  tch This Game: https://www.nba.com/how-to-watch-game-redirect/0022601200?p
@@ -8695,10 +8695,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Río Breogán
 DTSTART:20260829T180000Z
 DTEND:20260829T200000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:null@realmadrid.com
 DESCRIPTION:Friendlies
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Pabellón Municipal de Deportes (Pontevedra)
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -8711,10 +8711,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Kosner Baskonia
 DTSTART:20260905T180000Z
 DTEND:20260905T200000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:null@realmadrid.com
 DESCRIPTION:Friendlies
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Palacio de los Deportes de León
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -8727,10 +8727,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 La Laguna Tenerife - Real Madrid
 DTSTART:20260911T180000Z
 DTEND:20260911T200000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:null@realmadrid.com
 DESCRIPTION:Friendlies
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Pabellón Sergio Scariolo (Marbella)
 STATUS:CONFIRMED
 END:VEVENT
@@ -8738,10 +8738,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Unicaja - Real Madrid
 DTSTART:20260912T170000Z
 DTEND:20260912T190000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:null@realmadrid.com
 DESCRIPTION:Friendlies
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Palacio José Mª Martín Carpena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -8754,10 +8754,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Dubai Basketball - Real Madrid
 DTSTART:20260918T170000Z
 DTEND:20260918T190000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:2@realmadrid.com
 DESCRIPTION:EuroLeague Super Cup
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Desconocido/Unknown
 STATUS:CONFIRMED
 END:VEVENT
@@ -8765,10 +8765,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Olympiacos Piraeus - Real Madrid
 DTSTART:20260919T170000Z
 DTEND:20260919T190000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:3@realmadrid.com
 DESCRIPTION:EuroLeague Super Cup
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Desconocido/Unknown
 STATUS:CONFIRMED
 END:VEVENT
@@ -8776,10 +8776,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Dubai Basketball - Real Madrid
 DTSTART:20260924T160000Z
 DTEND:20260924T180000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:1@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Coca-Cola Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8787,10 +8787,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Unicaja
 DTSTART:20260927T170000Z
 DTEND:20260927T190000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:9@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8798,10 +8798,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Anadolu Efes Istanbul - Real Madrid
 DTSTART:20260929T170000Z
 DTEND:20260929T190000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:12@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Sinan Erdem Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8809,10 +8809,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Hapoel IBI Tel Aviv - Real Madrid
 DTSTART:20261001T160000Z
 DTEND:20261001T180000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:21@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Shlomo Group Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8820,10 +8820,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Monbus Obradoiro - Real Madrid
 DTSTART:20261004T103000Z
 DTEND:20261004T123000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:15@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Multiusos Fontes do Sar
 STATUS:CONFIRMED
 END:VEVENT
@@ -8831,10 +8831,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Partizan Mozzart Bet Belgrade
 DTSTART:20261008T184500Z
 DTEND:20261008T204500Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:36@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8842,10 +8842,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Kids and Us Manresa
 DTSTART:20261011T100000Z
 DTEND:20261011T120000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:23@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8853,10 +8853,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Armani Olimpia Milan - Real Madrid
 DTSTART:20261013T183000Z
 DTEND:20261013T203000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:44@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Mediolanum Forum di Assago
 STATUS:CONFIRMED
 END:VEVENT
@@ -8864,10 +8864,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - LDLC ASVEL Villeurbanne
 DTSTART:20261015T190000Z
 DTEND:20261015T210000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:54@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8875,10 +8875,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Surne Bilbao Basket
 DTSTART:20261018T103000Z
 DTEND:20261018T123000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:33@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8886,10 +8886,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Maccabi Rapyd Tel Aviv - Real Madrid
 DTSTART:20261022T180500Z
 DTEND:20261022T200500Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:63@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Menora Mivtachim Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8897,10 +8897,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 iLERNA Lleida - Real Madrid
 DTSTART:20261025T180000Z
 DTEND:20261025T200000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:45@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Pabellón Barris Nord
 STATUS:CONFIRMED
 END:VEVENT
@@ -8908,10 +8908,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Kosner Baskonia - Real Madrid
 DTSTART:20261027T200000Z
 DTEND:20261027T220000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:76@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Fernando Buesa Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8919,10 +8919,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Fenerbahce Tarfin Istanbul
 DTSTART:20261029T194500Z
 DTEND:20261029T214500Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:83@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8930,10 +8930,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Recoletas Salud San Pablo Burgos
 DTSTART:20261101T113000Z
 DTEND:20261101T133000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:51@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8941,10 +8941,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Panathinaikos AKTOR Athens
 DTSTART:20261104T194500Z
 DTEND:20261104T214500Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:92@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8952,10 +8952,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - UCAM Murcia
 DTSTART:20261108T180000Z
 DTEND:20261108T200000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:63@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8963,10 +8963,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Crvena Zvezda Meridianbet Belgrade
 DTSTART:20261112T200000Z
 DTEND:20261112T220000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:107@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8974,10 +8974,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Kosner Baskonia - Real Madrid
 DTSTART:20261115T180000Z
 DTEND:20261115T200000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:72@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Fernando Buesa Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8985,10 +8985,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Besiktas Istanbul - Real Madrid
 DTSTART:20261118T170000Z
 DTEND:20261118T190000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:120@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Sinan Erdem Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8996,10 +8996,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Olympiacos Piraeus - Real Madrid
 DTSTART:20261120T191500Z
 DTEND:20261120T211500Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:128@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Peace Friendship Stadium
 STATUS:CONFIRMED
 END:VEVENT
@@ -9007,10 +9007,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Asisa Joventut
 DTSTART:20261122T180000Z
 DTEND:20261122T200000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:81@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -9018,10 +9018,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Zalgiris Kaunas
 DTSTART:20261125T194500Z
 DTEND:20261125T214500Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:140@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -9029,10 +9029,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Barça
 DTSTART:20261203T194500Z
 DTEND:20261203T214500Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:145@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -9040,10 +9040,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - MoraBanc Andorra
 DTSTART:20261206T113000Z
 DTEND:20261206T133000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:87@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9056,10 +9056,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Leyma Coruña - Real Madrid
 DTSTART:20261208T160000Z
 DTEND:20261208T180000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:93@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Coliseum A Coruña
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9072,10 +9072,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 París Basketball - Real Madrid
 DTSTART:20261210T194500Z
 DTEND:20261210T214500Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:155@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Adidas Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9088,10 +9088,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Río Breogán - Real Madrid
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
-DTSTAMP:20261206T194334Z
+DTSTAMP:20261207T065812Z
 UID:100@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194334Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Pazo Provincial dos Deportes
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9104,10 +9104,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - FC Bayern Munich
 DTSTART:20261215T194500Z
 DTEND:20261215T214500Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:166@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9120,10 +9120,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Valencia Basket
 DTSTART:20261217T194500Z
 DTEND:20261217T214500Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:174@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9136,10 +9136,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Casademont Zaragoza - Real Madrid
 DTSTART:20261220T180000Z
 DTEND:20261220T200000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:117@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Pabellón Príncipe Felipe (Zaragoza)
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9152,10 +9152,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Virtus Bologna - Real Madrid
 DTSTART:20261222T193000Z
 DTEND:20261222T213000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:185@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Futurshow Station
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9168,10 +9168,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Barça - Real Madrid
 DTSTART:20261227T200000Z
 DTEND:20261227T220000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:126@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Palau Blaugrana
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9184,10 +9184,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Dubai Basketball
 DTSTART:20261229T200000Z
 DTEND:20261229T220000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:195@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9200,10 +9200,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - La Laguna Tenerife
 DTSTART:20270102T200000Z
 DTEND:20270102T220000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:134@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9216,10 +9216,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Valencia Basket - Real Madrid
 DTSTART:20270104T190000Z
 DTEND:20270104T210000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:141@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Roig Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9232,10 +9232,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Olympiacos Piraeus
 DTSTART:20270107T194500Z
 DTEND:20270107T214500Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:210@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9248,10 +9248,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - FIATC Girona
 DTSTART:20270110T113000Z
 DTEND:20270110T133000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:146@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9264,10 +9264,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Crvena Zvezda Meridianbet Belgrade - Real Madrid
 DTSTART:20270112T190000Z
 DTEND:20270112T210000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:213@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Belgrado Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9280,10 +9280,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Anadolu Efes Istanbul
 DTSTART:20270114T194500Z
 DTEND:20270114T214500Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:225@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9296,10 +9296,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Recoletas Salud San Pablo Burgos - Real Madrid
 DTSTART:20270116T183000Z
 DTEND:20270116T203000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:155@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Multiusos Coliseum Burgos
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9312,10 +9312,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Maccabi Rapyd Tel Aviv
 DTSTART:20270121T194500Z
 DTEND:20270121T214500Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:236@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9328,10 +9328,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Leyma Coruña
 DTSTART:20270124T110000Z
 DTEND:20270124T130000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:166@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9344,10 +9344,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Fenerbahce Tarfin Istanbul - Real Madrid
 DTSTART:20270129T174500Z
 DTEND:20270129T194500Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:246@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Fenerbahce Ulker Sports Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9360,10 +9360,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 UCAM Murcia - Real Madrid
 DTSTART:20270131T180000Z
 DTEND:20270131T200000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:180@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Palacio de los Deportes de Murcia
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9376,10 +9376,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Partizan Mozzart Bet Belgrade - Real Madrid
 DTSTART:20270202T194500Z
 DTEND:20270202T214500Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:256@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Aleksandar Nikolic Hall
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9392,10 +9392,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - París Basketball
 DTSTART:20270204T194500Z
 DTEND:20270204T214500Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:264@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9408,10 +9408,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Kosner Baskonia
 DTSTART:20270207T180000Z
 DTEND:20270207T200000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:189@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9424,10 +9424,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Zalgiris Kaunas - Real Madrid
 DTSTART:20270212T180000Z
 DTEND:20270212T200000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:279@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Zalgiris Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9440,10 +9440,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Kids and Us Manresa - Real Madrid
 DTSTART:20270214T180000Z
 DTEND:20270214T200000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:198@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Pabellón Nou Congost
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9456,10 +9456,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Barça - Real Madrid
 DTSTART:20270305T193000Z
 DTEND:20270305T213000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:289@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Palau Blaugrana
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9472,10 +9472,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Monbus Obradoiro
 DTSTART:20270307T170000Z
 DTEND:20270307T190000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:206@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9488,10 +9488,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Hapoel IBI Tel Aviv
 DTSTART:20270309T194500Z
 DTEND:20270309T214500Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:298@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9504,10 +9504,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Virtus Bologna
 DTSTART:20270311T194500Z
 DTEND:20270311T214500Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:305@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9520,10 +9520,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Valencia Basket
 DTSTART:20270314T180000Z
 DTEND:20270314T200000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:216@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9536,10 +9536,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Kosner Baskonia
 DTSTART:20270318T194500Z
 DTEND:20270318T214500Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:315@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9552,10 +9552,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 FIATC Girona - Real Madrid
 DTSTART:20270321T180000Z
 DTEND:20270321T200000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:225@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Pavelló Girona-Fontajau
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9568,10 +9568,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 FC Bayern Munich - Real Madrid
 DTSTART:20270324T190000Z
 DTEND:20270324T210000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:329@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Audi Dome
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9584,10 +9584,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Besiktas Istanbul
 DTSTART:20270326T194500Z
 DTEND:20270326T214500Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:340@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9600,10 +9600,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Barça
 DTSTART:20270328T170000Z
 DTEND:20270328T190000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:234@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9616,10 +9616,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Valencia Basket - Real Madrid
 DTSTART:20270401T183000Z
 DTEND:20270401T203000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:346@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Roig Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9632,10 +9632,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Asisa Joventut - Real Madrid
 DTSTART:20270404T150000Z
 DTEND:20270404T170000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:241@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Palau Olímpic de Badalona
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9648,10 +9648,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Armani Olimpia Milan
 DTSTART:20270406T184500Z
 DTEND:20270406T204500Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:358@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9664,10 +9664,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 LDLC ASVEL Villeurbanne - Real Madrid
 DTSTART:20270408T180000Z
 DTEND:20270408T200000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:362@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Astroballe
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9680,10 +9680,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 La Laguna Tenerife - Real Madrid
 DTSTART:20270411T170000Z
 DTEND:20270411T190000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:252@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Pabellón Santiago Martín de La Laguna
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9696,10 +9696,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Panathinaikos AKTOR Athens - Real Madrid
 DTSTART:20270415T181500Z
 DTEND:20270415T201500Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:375@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Telekom Center Athens
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9712,10 +9712,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Río Breogán
 DTSTART:20270418T103000Z
 DTEND:20270418T123000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:258@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9728,10 +9728,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - iLERNA Lleida
 DTSTART:20270425T103000Z
 DTEND:20270425T123000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:267@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9744,10 +9744,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Surne Bilbao Basket - Real Madrid
 DTSTART:20270502T170000Z
 DTEND:20270502T190000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:279@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Bilbao Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9760,10 +9760,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Unicaja - Real Madrid
 DTSTART:20270509T170000Z
 DTEND:20270509T190000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:288@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Palacio José Mª Martín Carpena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9776,10 +9776,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Casademont Zaragoza
 DTSTART:20270516T103000Z
 DTEND:20270516T123000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:294@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9792,10 +9792,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 MoraBanc Andorra - Real Madrid
 DTSTART:20270520T220000Z
 DTEND:20270521T000000Z
-DTSTAMP:20261206T194335Z
+DTSTAMP:20261207T065812Z
 UID:298@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261206T194335Z
+LAST-MODIFIED:20261207T065812Z
 LOCATION:Poliesportiu d'Andorra
 STATUS:CONFIRMED
 END:VEVENT
