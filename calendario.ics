@@ -6,253 +6,27 @@ METHOD:PUBLISH
 X-WR-CALNAME:Calendario Deportes
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-SUMMARY:🏎 FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026 - Practice 3
-DTSTART:20261128T143000Z
-DTEND:20261128T153000Z
-DTSTAMP:20261212T052846Z
-UID:691e9a0a54aa88334e04b911
+SUMMARY:🏁 FORMULA 1 HEINEKEN CHINESE GRAND PRIX 2027 - Race
+DTSTART:20270418T070000Z
+DTEND:20270418T090000Z
+DTSTAMP:20261221T044402Z
+UID:6aad347354aa884dc43766e8
 SEQUENCE:0
 CLASS:PUBLIC
 DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  de world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow
-  on the go with F1 TV\nhttps://cal.f1.com/f/28Rs8m/2jVnk\n\nVisit the Race
-  Hub\nhttps://cal.f1.com/f/28Rs8r/2jVnk\n\nFree sign up to F1 Unlocked\nht
- tps://cal.f1.com/f/28Rs8v/2jVnk\n\nDownload the Official F1 Race Programme
-  App\nhttps://cal.f1.com/f/28Rs8B/2jVnk\n\nWear your favourite teams colou
- rs with F1 store\nhttps://cal.f1.com/f/28Rs8J/2jVnk\n\nChoose where to wat
- ch a race with F1 Tickets\nhttps://cal.f1.com/f/28Rs8P/2jVnk\n\nFollow us 
- on Facebook\nhttps://cal.f1.com/f/28Rs8W/2jVnk\n\nFollow us on X\nhttps://
- cal.f1.com/f/28Rs91/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
- 28Rs95/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/28Rs99/2jVnk\n\n
- Manage my ECAL\nhttps://cal.f1.com/f/28Rs9q/2jVnk\n\n
-LAST-MODIFIED:20261212T052846Z
-LOCATION:Qatar
-PRIORITY:5
-TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
-X-MICROSOFT-CDO-IMPORTANCE:1
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏁 FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026 - Race
-DTSTART:20261129T160000Z
-DTEND:20261129T180000Z
-DTSTAMP:20261212T052846Z
-UID:691e9a0a54aa88334e04b913
-SEQUENCE:0
-CLASS:PUBLIC
-DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
- de world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow
-  on the go with F1 TV\nhttps://cal.f1.com/f/28RsbX/2jVnk\n\nVisit the Race
-  Hub\nhttps://cal.f1.com/f/28Rsc2/2jVnk\n\nFree sign up to F1 Unlocked\nht
- tps://cal.f1.com/f/28Rsc7/2jVnk\n\nDownload the Official F1 Race Programme
-  App\nhttps://cal.f1.com/f/28Rscd/2jVnk\n\nWear your favourite teams colou
- rs with F1 store\nhttps://cal.f1.com/f/28Rsck/2jVnk\n\nChoose where to wat
- ch a race with F1 Tickets\nhttps://cal.f1.com/f/28Rscm/2jVnk\n\nFollow us 
- on Facebook\nhttps://cal.f1.com/f/28Rscs/2jVnk\n\nFollow us on X\nhttps://
- cal.f1.com/f/28Rscz/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
- 28RscF/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/28RscL/2jVnk\n\n
- Manage my ECAL\nhttps://cal.f1.com/f/28Rsd2/2jVnk\n\n
-LAST-MODIFIED:20261212T052846Z
-LOCATION:Qatar
-PRIORITY:5
-TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
-X-MICROSOFT-CDO-IMPORTANCE:1
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏎 FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Practice
-  1
-DTSTART:20261204T093000Z
-DTEND:20261204T103000Z
-DTSTAMP:20261212T052846Z
-UID:691e9a0b54aa88334e04b91e
-SEQUENCE:0
-CLASS:PUBLIC
-DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
- de world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow
-  on the go with F1 TV\nhttps://cal.f1.com/f/28RssN/2jVnk\n\nVisit the Race
-  Hub\nhttps://cal.f1.com/f/28RssS/2jVnk\n\nFree sign up to F1 Unlocked\nht
- tps://cal.f1.com/f/28RssY/2jVnk\n\nDownload the Official F1 Race Programme
-  App\nhttps://cal.f1.com/f/28Rst7/2jVnk\n\nWear your favourite teams colou
- rs with F1 store\nhttps://cal.f1.com/f/28Rstb/2jVnk\n\nChoose where to wat
- ch a race with F1 Tickets\nhttps://cal.f1.com/f/28Rstg/2jVnk\n\nFollow us 
- on Facebook\nhttps://cal.f1.com/f/28Rstm/2jVnk\n\nFollow us on X\nhttps://
- cal.f1.com/f/28Rsts/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
- 28Rstx/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/28RstD/2jVnk\n\n
- Manage my ECAL\nhttps://cal.f1.com/f/28RstW/2jVnk\n\n
-LAST-MODIFIED:20261212T052846Z
-LOCATION:United Arab Emirates
-PRIORITY:5
-TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
-X-MICROSOFT-CDO-IMPORTANCE:1
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏎 FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Practice
-  2
-DTSTART:20261204T130000Z
-DTEND:20261204T140000Z
-DTSTAMP:20261212T052846Z
-UID:691e9a0b54aa88334e04b91f
-SEQUENCE:0
-CLASS:PUBLIC
-DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
- de world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow
-  on the go with F1 TV\nhttps://cal.f1.com/f/28Rsv3/2jVnk\n\nVisit the Race
-  Hub\nhttps://cal.f1.com/f/28Rsv8/2jVnk\n\nFree sign up to F1 Unlocked\nht
- tps://cal.f1.com/f/28Rsvd/2jVnk\n\nDownload the Official F1 Race Programme
-  App\nhttps://cal.f1.com/f/28Rsvl/2jVnk\n\nWear your favourite teams colou
- rs with F1 store\nhttps://cal.f1.com/f/28Rsvs/2jVnk\n\nChoose where to wat
- ch a race with F1 Tickets\nhttps://cal.f1.com/f/28Rsvw/2jVnk\n\nFollow us 
- on Facebook\nhttps://cal.f1.com/f/28RsvC/2jVnk\n\nFollow us on X\nhttps://
- cal.f1.com/f/28RsvH/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
- 28RsvQ/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/28RsvW/2jVnk\n\n
- Manage my ECAL\nhttps://cal.f1.com/f/28Rswc/2jVnk\n\n
-LAST-MODIFIED:20261212T052846Z
-LOCATION:United Arab Emirates
-PRIORITY:5
-TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
-X-MICROSOFT-CDO-IMPORTANCE:1
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏎 FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Practice
-  3
-DTSTART:20261205T103000Z
-DTEND:20261205T113000Z
-DTSTAMP:20261212T052846Z
-UID:691e9a0b54aa88334e04b920
-SEQUENCE:0
-CLASS:PUBLIC
-DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
- de world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow
-  on the go with F1 TV\nhttps://cal.f1.com/f/28Rswk/2jVnk\n\nVisit the Race
-  Hub\nhttps://cal.f1.com/f/28Rswm/2jVnk\n\nFree sign up to F1 Unlocked\nht
- tps://cal.f1.com/f/28Rsws/2jVnk\n\nDownload the Official F1 Race Programme
-  App\nhttps://cal.f1.com/f/28Rswz/2jVnk\n\nWear your favourite teams colou
- rs with F1 store\nhttps://cal.f1.com/f/28RswF/2jVnk\n\nChoose where to wat
- ch a race with F1 Tickets\nhttps://cal.f1.com/f/28RswL/2jVnk\n\nFollow us 
- on Facebook\nhttps://cal.f1.com/f/28RswR/2jVnk\n\nFollow us on X\nhttps://
- cal.f1.com/f/28RswX/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
- 28Rsx2/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/28Rsx6/2jVnk\n\n
- Manage my ECAL\nhttps://cal.f1.com/f/28Rsxm/2jVnk\n\n
-LAST-MODIFIED:20261212T052846Z
-LOCATION:United Arab Emirates
-PRIORITY:5
-TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
-X-MICROSOFT-CDO-IMPORTANCE:1
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:⏱️ FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Qualif
- ying
-DTSTART:20261205T140000Z
-DTEND:20261205T150000Z
-DTSTAMP:20261212T052846Z
-UID:691e9a0b54aa88334e04b921
-SEQUENCE:0
-CLASS:PUBLIC
-DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
- de world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow
-  on the go with F1 TV\nhttps://cal.f1.com/f/28Rsxs/2jVnk\n\nVisit the Race
-  Hub\nhttps://cal.f1.com/f/28Rsxy/2jVnk\n\nFree sign up to F1 Unlocked\nht
- tps://cal.f1.com/f/28RsxD/2jVnk\n\nDownload the Official F1 Race Programme
-  App\nhttps://cal.f1.com/f/28RsxK/2jVnk\n\nWear your favourite teams colou
- rs with F1 store\nhttps://cal.f1.com/f/28RsxQ/2jVnk\n\nChoose where to wat
- ch a race with F1 Tickets\nhttps://cal.f1.com/f/28RsxV/2jVnk\n\nFollow us 
- on Facebook\nhttps://cal.f1.com/f/28Rsy2/2jVnk\n\nFollow us on X\nhttps://
- cal.f1.com/f/28Rsy5/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
- 28Rsy9/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/28Rsyg/2jVnk\n\n
- Manage my ECAL\nhttps://cal.f1.com/f/28RsyB/2jVnk\n\n
-LAST-MODIFIED:20261212T052846Z
-LOCATION:United Arab Emirates
-PRIORITY:5
-TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
-X-MICROSOFT-CDO-IMPORTANCE:1
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏁 FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Race
-DTSTART:20261206T130000Z
-DTEND:20261206T150000Z
-DTSTAMP:20261212T052846Z
-UID:691e9a0b54aa88334e04b922
-SEQUENCE:0
-CLASS:PUBLIC
-DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
- de world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow
-  on the go with F1 TV\nhttps://cal.f1.com/f/28RsyD/2jVnk\n\nVisit the Race
-  Hub\nhttps://cal.f1.com/f/28RsyL/2jVnk\n\nFree sign up to F1 Unlocked\nht
- tps://cal.f1.com/f/28RsyR/2jVnk\n\nDownload the Official F1 Race Programme
-  App\nhttps://cal.f1.com/f/28RsyW/2jVnk\n\nWear your favourite teams colou
- rs with F1 store\nhttps://cal.f1.com/f/28Rsz8/2jVnk\n\nChoose where to wat
- ch a race with F1 Tickets\nhttps://cal.f1.com/f/28Rszf/2jVnk\n\nFollow us 
- on Facebook\nhttps://cal.f1.com/f/28Rszl/2jVnk\n\nFollow us on X\nhttps://
- cal.f1.com/f/28Rszt/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
- 28Rszz/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/28RszH/2jVnk\n\n
- Manage my ECAL\nhttps://cal.f1.com/f/28RszY/2jVnk\n\n
-LAST-MODIFIED:20261212T052846Z
-LOCATION:United Arab Emirates
+  on the go with F1 TV\nhttps://cal.f1.com/f/2snqx9/2jVnk\n\nVisit the Race
+  Hub\nhttps://cal.f1.com/f/2snqxb/2jVnk\n\nFree sign up to F1 Unlocked\nht
+ tps://cal.f1.com/f/2snqxc/2jVnk\n\nDownload the Official F1 Race Programme
+  App\nhttps://cal.f1.com/f/2snqxd/2jVnk\n\nWear your favourite teams colou
+ rs with F1 store\nhttps://cal.f1.com/f/2snqxf/2jVnk\n\nChoose where to wat
+ ch a race with F1 Tickets\nhttps://cal.f1.com/f/2snqxg/2jVnk\n\nFollow us 
+ on Facebook\nhttps://cal.f1.com/f/2snqxh/2jVnk\n\nFollow us on X\nhttps://
+ cal.f1.com/f/2snqxj/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
+ 2snqxk/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqxl/2jVnk\n\n
+ Manage my ECAL\nhttps://cal.f1.com/f/2snqxp/2jVnk\n\n
+LAST-MODIFIED:20261221T044402Z
+LOCATION:China
 PRIORITY:5
 TRANSP:TRANSPARENT
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
@@ -272,7 +46,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 ARAMCO PRE-SEASON TESTING 2027 - Practice 1 (TBC)
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-DTSTAMP:20261212T052846Z
+DTSTAMP:20261221T044402Z
 UID:6aad26c654aa884a2d37421e
 SEQUENCE:0
 CLASS:PUBLIC
@@ -289,7 +63,7 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  Q/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2sndW4/2jVnk\n\nFo
  llow us on TikTok\nhttps://cal.f1.com/f/2sndWd/2jVnk\n\nManage my ECAL\nht
  tps://cal.f1.com/f/2sndWK/2jVnk\n\n
-LAST-MODIFIED:20261212T052846Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Bahrain
 PRIORITY:5
 TRANSP:TRANSPARENT
@@ -310,7 +84,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 ARAMCO PRE-SEASON TESTING 2027 - Practice 2 (TBC)
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261212T052846Z
+DTSTAMP:20261221T044402Z
 UID:6aad26c754aa884a2d37421f
 SEQUENCE:0
 CLASS:PUBLIC
@@ -327,7 +101,7 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  M/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2sndXT/2jVnk\n\nFo
  llow us on TikTok\nhttps://cal.f1.com/f/2sndY3/2jVnk\n\nManage my ECAL\nht
  tps://cal.f1.com/f/2sndYK/2jVnk\n\n
-LAST-MODIFIED:20261212T052846Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Bahrain
 PRIORITY:5
 TRANSP:TRANSPARENT
@@ -348,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 ARAMCO PRE-SEASON TESTING 2027 - Practice 3 (TBC)
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
-DTSTAMP:20261212T052846Z
+DTSTAMP:20261221T044402Z
 UID:6aad26c754aa884a2d374220
 SEQUENCE:0
 CLASS:PUBLIC
@@ -365,7 +139,7 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  D/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2sndZH/2jVnk\n\nFo
  llow us on TikTok\nhttps://cal.f1.com/f/2sndZQ/2jVnk\n\nManage my ECAL\nht
  tps://cal.f1.com/f/2snf1h/2jVnk\n\n
-LAST-MODIFIED:20261212T052846Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Bahrain
 PRIORITY:5
 TRANSP:TRANSPARENT
@@ -386,7 +160,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 ARAMCO PRE-SEASON TESTING 2027 - Practice 4 (TBC)
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-DTSTAMP:20261212T052846Z
+DTSTAMP:20261221T044402Z
 UID:6aad26c754aa884a2d374221
 SEQUENCE:0
 CLASS:PUBLIC
@@ -403,85 +177,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  Q/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snf32/2jVnk\n\nFo
  llow us on TikTok\nhttps://cal.f1.com/f/2snf3d/2jVnk\n\nManage my ECAL\nht
  tps://cal.f1.com/f/2snf3N/2jVnk\n\n
-LAST-MODIFIED:20261212T052846Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Bahrain
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
-X-MICROSOFT-CDO-IMPORTANCE:1
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:⏱️ FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026 - Qualifying
-DTSTART:20261128T180000Z
-DTEND:20261128T190000Z
-DTSTAMP:20261212T052846Z
-UID:691e9a0a54aa88334e04b912
-SEQUENCE:0
-CLASS:PUBLIC
-DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
- de world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow
-  on the go with F1 TV\nhttps://cal.f1.com/f/28Rs9z/2jVnk\n\nVisit the Race
-  Hub\nhttps://cal.f1.com/f/28Rs9K/2jVnk\n\nFree sign up to F1 Unlocked\nht
- tps://cal.f1.com/f/28Rs9Q/2jVnk\n\nDownload the Official F1 Race Programme
-  App\nhttps://cal.f1.com/f/28Rs9W/2jVnk\n\nWear your favourite teams colou
- rs with F1 store\nhttps://cal.f1.com/f/28Rsb3/2jVnk\n\nChoose where to wat
- ch a race with F1 Tickets\nhttps://cal.f1.com/f/28Rsb7/2jVnk\n\nFollow us 
- on Facebook\nhttps://cal.f1.com/f/28Rsbc/2jVnk\n\nFollow us on X\nhttps://
- cal.f1.com/f/28Rsbh/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
- 28Rsbm/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/28Rsbs/2jVnk\n\n
- Manage my ECAL\nhttps://cal.f1.com/f/28RsbM/2jVnk\n\n
-LAST-MODIFIED:20261212T052846Z
-LOCATION:Qatar
-PRIORITY:5
-TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
-X-MICROSOFT-CDO-IMPORTANCE:1
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT30M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏁 FORMULA 1 HEINEKEN CHINESE GRAND PRIX 2027 - Race
-DTSTART:20270418T070000Z
-DTEND:20270418T090000Z
-DTSTAMP:00010101T000000Z
-UID:6aad347354aa884dc43766e8
-SEQUENCE:0
-CLASS:PUBLIC
-DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
- de world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow
-  on the go with F1 TV\nhttps://cal.f1.com/f/2snqx9/2jVnk\n\nVisit the Race
-  Hub\nhttps://cal.f1.com/f/2snqxb/2jVnk\n\nFree sign up to F1 Unlocked\nht
- tps://cal.f1.com/f/2snqxc/2jVnk\n\nDownload the Official F1 Race Programme
-  App\nhttps://cal.f1.com/f/2snqxd/2jVnk\n\nWear your favourite teams colou
- rs with F1 store\nhttps://cal.f1.com/f/2snqxf/2jVnk\n\nChoose where to wat
- ch a race with F1 Tickets\nhttps://cal.f1.com/f/2snqxg/2jVnk\n\nFollow us 
- on Facebook\nhttps://cal.f1.com/f/2snqxh/2jVnk\n\nFollow us on X\nhttps://
- cal.f1.com/f/2snqxj/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
- 2snqxk/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqxl/2jVnk\n\n
- Manage my ECAL\nhttps://cal.f1.com/f/2snqxp/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
-LOCATION:China
-PRIORITY:5
-TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -499,7 +198,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 STC SAUDI ARABIAN GRAND PRIX 2027 - Practice 1
 DTSTART:20270319T133000Z
 DTEND:20270319T143000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc437913c
 SEQUENCE:0
 CLASS:PUBLIC
@@ -515,11 +214,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sstNv/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sstNN/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sstP8/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sstQp/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Saudi Arabia
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -537,7 +235,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2027 - Practice 1
 DTSTART:20270312T113000Z
 DTEND:20270312T123000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766e4
 SEQUENCE:0
 CLASS:PUBLIC
@@ -553,11 +251,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqw2/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqw3/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqw4/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqw7/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Bahrain
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -576,7 +273,7 @@ SUMMARY:⏱️ FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2027 - Sprint Qualifi
  cation
 DTSTART:20270312T153000Z
 DTEND:20270312T161400Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766e5
 SEQUENCE:0
 CLASS:PUBLIC
@@ -592,11 +289,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqwh/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqwj/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqwk/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqwn/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Bahrain
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -614,7 +310,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2027 - Sprint Race
 DTSTART:20270313T120000Z
 DTEND:20270313T130000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884a2d3744ed
 SEQUENCE:0
 CLASS:PUBLIC
@@ -630,11 +326,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqwx/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqwy/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqwz/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqwD/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Bahrain
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -652,7 +347,7 @@ BEGIN:VEVENT
 SUMMARY:⏱️ FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2027 - Qualifying
 DTSTART:20270313T160000Z
 DTEND:20270313T170000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766e6
 SEQUENCE:0
 CLASS:PUBLIC
@@ -668,11 +363,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqwN/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqwP/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqwQ/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqwT/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Bahrain
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -690,7 +384,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2027 - Race
 DTSTART:20270314T150000Z
 DTEND:20270314T170000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766e7
 SEQUENCE:0
 CLASS:PUBLIC
@@ -706,11 +400,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqx3/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqx4/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqx5/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqx8/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Bahrain
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -728,7 +421,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 STC SAUDI ARABIAN GRAND PRIX 2027 - Practice 2
 DTSTART:20270319T170000Z
 DTEND:20270319T180000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc437913d
 SEQUENCE:0
 CLASS:PUBLIC
@@ -744,11 +437,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sstTn/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sstTC/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sstTY/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sstW7/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Saudi Arabia
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -766,7 +458,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 STC SAUDI ARABIAN GRAND PRIX 2027 - Practice 3
 DTSTART:20270320T133000Z
 DTEND:20270320T143000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc437913e
 SEQUENCE:0
 CLASS:PUBLIC
@@ -782,11 +474,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sstYQ/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sstZb/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sstZt/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssv1M/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Saudi Arabia
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -804,7 +495,7 @@ BEGIN:VEVENT
 SUMMARY:⏱️ FORMULA 1 STC SAUDI ARABIAN GRAND PRIX 2027 - Qualifying
 DTSTART:20270320T170000Z
 DTEND:20270320T180000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc437913f
 SEQUENCE:0
 CLASS:PUBLIC
@@ -820,11 +511,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssv47/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssv4p/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssv4K/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssv5F/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Saudi Arabia
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -842,7 +532,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 STC SAUDI ARABIAN GRAND PRIX 2027 - Race
 DTSTART:20270321T180000Z
 DTEND:20270321T200000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379140
 SEQUENCE:0
 CLASS:PUBLIC
@@ -858,11 +548,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssv8l/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssv8N/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssv94/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssvbp/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Saudi Arabia
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -881,7 +570,7 @@ SUMMARY:🏎 FORMULA 1 MOËT & CHANDON AUSTRALIAN GRAND PRIX 2027 - Practi
  ce 1
 DTSTART:20270402T013000Z
 DTEND:20270402T023000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379141
 SEQUENCE:0
 CLASS:PUBLIC
@@ -897,11 +586,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssvfj/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssvfB/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssvfP/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssvgK/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Australia
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -920,7 +608,7 @@ SUMMARY:⏱️ FORMULA 1 MOËT & CHANDON AUSTRALIAN GRAND PRIX 2027 - Spri
  nt Qualification
 DTSTART:20270402T053000Z
 DTEND:20270402T061400Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379142
 SEQUENCE:0
 CLASS:PUBLIC
@@ -936,11 +624,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssvkl/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssvkB/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssvkQ/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssvm7/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Australia
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -959,7 +646,7 @@ SUMMARY:🏁 FORMULA 1 MOËT & CHANDON AUSTRALIAN GRAND PRIX 2027 - Sprint
   Race
 DTSTART:20270403T010000Z
 DTEND:20270403T020000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379143
 SEQUENCE:0
 CLASS:PUBLIC
@@ -975,11 +662,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssvq2/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssvql/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssvqG/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssvrZ/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Australia
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -998,7 +684,7 @@ SUMMARY:⏱️ FORMULA 1 MOËT & CHANDON AUSTRALIAN GRAND PRIX 2027 - Qual
  ifying
 DTSTART:20270403T050000Z
 DTEND:20270403T060000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379144
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1014,11 +700,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssvvG/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssvvZ/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssvwj/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssvxt/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Australia
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1036,7 +721,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 MOËT & CHANDON AUSTRALIAN GRAND PRIX 2027 - Race
 DTSTART:20270404T050000Z
 DTEND:20270404T070000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379145
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1052,11 +737,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssvBb/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssvBx/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssvBW/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssvD4/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Australia
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1074,7 +758,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 LENOVO JAPANESE GRAND PRIX 2027 - Practice 1
 DTSTART:20270409T023000Z
 DTEND:20270409T033000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379146
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1090,11 +774,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssvGY/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssvHh/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssvHB/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssvJK/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Japan
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1113,7 +796,7 @@ SUMMARY:⏱️ FORMULA 1 LENOVO JAPANESE GRAND PRIX 2027 - Sprint Qualific
  ation
 DTSTART:20270409T063000Z
 DTEND:20270409T071400Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379147
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1129,11 +812,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssvMc/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssvML/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssvNm/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssvPj/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Japan
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1151,7 +833,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 LENOVO JAPANESE GRAND PRIX 2027 - Sprint Race
 DTSTART:20270410T020000Z
 DTEND:20270410T030000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379148
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1167,11 +849,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssvRB/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssvRR/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssvSc/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssvT9/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Japan
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1189,7 +870,7 @@ BEGIN:VEVENT
 SUMMARY:⏱️ FORMULA 1 LENOVO JAPANESE GRAND PRIX 2027 - Qualifying
 DTSTART:20270410T060000Z
 DTEND:20270410T070000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379149
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1205,11 +886,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssvWT/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssvXg/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssvXx/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssvYR/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Japan
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1227,7 +907,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 LENOVO JAPANESE GRAND PRIX 2027 - Race
 DTSTART:20270411T060000Z
 DTEND:20270411T080000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc437914a
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1243,11 +923,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssw2d/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssw2q/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssw2P/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssw41/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Japan
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1265,7 +944,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 HEINEKEN CHINESE GRAND PRIX 2027 - Practice 1
 DTSTART:20270416T053000Z
 DTEND:20270416T063000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad26c754aa884a2d374222
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1281,11 +960,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snf5G/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snf5R/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snf63/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snf6t/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:China
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1303,7 +981,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 HEINEKEN CHINESE GRAND PRIX 2027 - Practice 2
 DTSTART:20270416T090000Z
 DTEND:20270416T100000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad26c754aa884a2d374223
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1319,11 +997,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snf7N/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snf7Y/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snf89/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snf8L/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:China
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1341,7 +1018,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 HEINEKEN CHINESE GRAND PRIX 2027 - Practice 3
 DTSTART:20270417T043000Z
 DTEND:20270417T053000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad26c754aa884a2d374224
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1357,11 +1034,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snfbm/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snfby/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snfbK/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snfct/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:China
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1379,7 +1055,7 @@ BEGIN:VEVENT
 SUMMARY:⏱️ FORMULA 1 HEINEKEN CHINESE GRAND PRIX 2027 - Qualifying
 DTSTART:20270417T080000Z
 DTEND:20270417T090000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad26c754aa884a2d374225
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1395,11 +1071,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snff5/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snffg/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snfft/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snffY/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:China
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1417,7 +1092,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 HARD ROCK MIAMI GRAND PRIX 2027 - Practice 1
 DTSTART:20270430T173000Z
 DTEND:20270430T183000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766e9
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1433,11 +1108,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqxy/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqxC/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqxF/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqxJ/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United States
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1455,7 +1129,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 HARD ROCK MIAMI GRAND PRIX 2027 - Practice 2
 DTSTART:20270430T210000Z
 DTEND:20270430T220000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766ea
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1471,11 +1145,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqxS/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqxT/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqxV/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqxY/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United States
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1493,7 +1166,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 HARD ROCK MIAMI GRAND PRIX 2027 - Practice 3
 DTSTART:20270501T163000Z
 DTEND:20270501T173000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766eb
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1509,11 +1182,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqy7/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqy8/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqy9/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqyd/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United States
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1531,7 +1203,7 @@ BEGIN:VEVENT
 SUMMARY:⏱️ FORMULA 1 HARD ROCK MIAMI GRAND PRIX 2027 - Qualifying
 DTSTART:20270501T200000Z
 DTEND:20270501T210000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766ec
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1547,11 +1219,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqyn/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqyp/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqyq/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqyt/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United States
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1569,7 +1240,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 HARD ROCK MIAMI GRAND PRIX 2027 - Race
 DTSTART:20270502T200000Z
 DTEND:20270502T220000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766ed
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1585,11 +1256,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqyD/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqyF/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqyG/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqyK/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United States
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1607,7 +1277,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 AWS GRAND PRIX DU CANADA 2027 - Practice 1
 DTSTART:20270521T163000Z
 DTEND:20270521T173000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc437914b
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1623,11 +1293,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sswh6/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sswhr/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sswhF/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sswjQ/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Canada
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1646,7 +1315,7 @@ SUMMARY:⏱️ FORMULA 1 AWS GRAND PRIX DU CANADA 2027 - Sprint Qualificat
  ion
 DTSTART:20270521T203000Z
 DTEND:20270521T211400Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc437914c
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1662,11 +1331,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sswnn/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sswnN/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sswpL/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sswrc/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Canada
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1684,7 +1352,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 AWS GRAND PRIX DU CANADA 2027 - Sprint Race
 DTSTART:20270522T160000Z
 DTEND:20270522T170000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc437914d
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1700,11 +1368,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sswvj/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sswvB/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sswvW/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sswxc/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Canada
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1722,7 +1389,7 @@ BEGIN:VEVENT
 SUMMARY:⏱️ FORMULA 1 AWS GRAND PRIX DU CANADA 2027 - Qualifying
 DTSTART:20270522T200000Z
 DTEND:20270522T210000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc437914e
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1738,11 +1405,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sswBb/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sswBt/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sswBS/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sswD4/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Canada
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1760,7 +1426,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 AWS GRAND PRIX DU CANADA 2027 - Race
 DTSTART:20270523T190000Z
 DTEND:20270523T210000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc437914f
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1776,11 +1442,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sswJm/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sswJJ/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sswK1/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sswLk/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Canada
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1799,7 +1464,7 @@ SUMMARY:🏎 FORMULA 1 LOUIS VUITTON GRAND PRIX DE MONACO 2027 - Practice
  1
 DTSTART:20270604T103000Z
 DTEND:20270604T113000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379150
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1815,11 +1480,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sswPg/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sswQ3/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sswQw/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sswRD/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Monaco
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1838,7 +1502,7 @@ SUMMARY:⏱️ FORMULA 1 LOUIS VUITTON GRAND PRIX DE MONACO 2027 - Sprint
  Qualification
 DTSTART:20270604T143000Z
 DTEND:20270604T151400Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379151
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1854,11 +1518,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sswVn/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sswVG/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sswVY/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sswXm/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Monaco
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1877,7 +1540,7 @@ SUMMARY:🏁 FORMULA 1 LOUIS VUITTON GRAND PRIX DE MONACO 2027 - Sprint Ra
  ce
 DTSTART:20270605T100000Z
 DTEND:20270605T110000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379152
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1893,11 +1556,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssx2L/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssx38/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssx3v/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssx55/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Monaco
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1916,7 +1578,7 @@ SUMMARY:⏱️ FORMULA 1 LOUIS VUITTON GRAND PRIX DE MONACO 2027 - Qualify
  ing
 DTSTART:20270605T140000Z
 DTEND:20270605T150000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379153
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1932,11 +1594,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssx7W/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssx8l/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssx8L/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssxb5/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Monaco
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1954,7 +1615,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 LOUIS VUITTON GRAND PRIX DE MONACO 2027 - Race
 DTSTART:20270606T130000Z
 DTEND:20270606T150000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379154
 SEQUENCE:0
 CLASS:PUBLIC
@@ -1970,11 +1631,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssxf4/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssxfx/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssxfY/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssxhj/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Monaco
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -1993,7 +1653,7 @@ SUMMARY:🏎 FORMULA 1 MSC CRUISES GRANDE PRÉMIO DE PORTUGAL 2027 - Pract
  ice 1
 DTSTART:20270618T123000Z
 DTEND:20270618T133000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379155
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2009,11 +1669,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssxmS/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssxng/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssxnH/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssxpS/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Portugal
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2032,7 +1691,7 @@ SUMMARY:🏎 FORMULA 1 MSC CRUISES GRANDE PRÉMIO DE PORTUGAL 2027 - Pract
  ice 2
 DTSTART:20270618T160000Z
 DTEND:20270618T170000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379156
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2048,11 +1707,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssxsZ/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssxtb/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssxtw/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssxvw/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Portugal
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2071,7 +1729,7 @@ SUMMARY:🏎 FORMULA 1 MSC CRUISES GRANDE PRÉMIO DE PORTUGAL 2027 - Pract
  ice 3
 DTSTART:20270619T113000Z
 DTEND:20270619T123000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379157
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2087,11 +1745,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssxyH/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssxz8/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssxzw/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssxBZ/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Portugal
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2110,7 +1767,7 @@ SUMMARY:⏱️ FORMULA 1 MSC CRUISES GRANDE PRÉMIO DE PORTUGAL 2027 - Qua
  lifying
 DTSTART:20270619T150000Z
 DTEND:20270619T160000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379158
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2126,11 +1783,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssxFJ/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssxG6/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssxGp/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssxHX/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Portugal
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2148,7 +1804,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 MSC CRUISES GRANDE PRÉMIO DE PORTUGAL 2027 - Race
 DTSTART:20270620T140000Z
 DTEND:20270620T160000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d754aa884dc4379159
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2164,11 +1820,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssxMn/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssxMS/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssxNd/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssxPr/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Portugal
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2186,7 +1841,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 TAG HEUER BRITISH GRAND PRIX 2027 - Practice 1
 DTSTART:20270702T113000Z
 DTEND:20270702T123000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad26c754aa884a2d374226
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2202,11 +1857,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snfhw/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snfhG/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snfhV/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snfjn/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United Kingdom
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2225,7 +1879,7 @@ SUMMARY:⏱️ FORMULA 1 TAG HEUER BRITISH GRAND PRIX 2027 - Sprint Qualif
  ication
 DTSTART:20270702T153000Z
 DTEND:20270702T161400Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766ee
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2241,11 +1895,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqyT/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqyV/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqyW/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqyZ/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United Kingdom
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2263,7 +1916,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 TAG HEUER BRITISH GRAND PRIX 2027 - Sprint Race
 DTSTART:20270703T110000Z
 DTEND:20270703T120000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766ef
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2279,11 +1932,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqz8/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqz9/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqzb/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqzf/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United Kingdom
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2301,7 +1953,7 @@ BEGIN:VEVENT
 SUMMARY:⏱️ FORMULA 1 TAG HEUER BRITISH GRAND PRIX 2027 - Qualifying
 DTSTART:20270703T150000Z
 DTEND:20270703T160000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766f0
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2317,11 +1969,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqzp/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqzq/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqzr/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqzv/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United Kingdom
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2339,7 +1990,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 TAG HEUER BRITISH GRAND PRIX 2027 - Race
 DTSTART:20270704T140000Z
 DTEND:20270704T160000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766f1
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2355,11 +2006,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqzF/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqzG/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqzH/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqzL/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United Kingdom
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2377,7 +2027,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 QATAR AIRWAYS AUSTRIAN GRAND PRIX 2027 - Practice 1
 DTSTART:20270709T113000Z
 DTEND:20270709T123000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766f2
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2393,11 +2043,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqzV/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqzW/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqzX/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqB1/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Austria
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2415,7 +2064,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 QATAR AIRWAYS AUSTRIAN GRAND PRIX 2027 - Practice 2
 DTSTART:20270709T150000Z
 DTEND:20270709T160000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766f3
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2431,11 +2080,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqB9/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqBb/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqBc/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqBg/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Austria
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2453,7 +2101,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA  2027 - Practice 2
 DTSTART:20270910T150000Z
 DTEND:20270910T160000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad26c754aa884a2d374228
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2469,11 +2117,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snfmY/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snfn6/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snfnf/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snfnR/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Spain
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2491,7 +2138,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 QATAR AIRWAYS AUSTRIAN GRAND PRIX 2027 - Practice 3
 DTSTART:20270710T103000Z
 DTEND:20270710T113000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766f4
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2507,11 +2154,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqBq/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqBr/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqBs/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqBw/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Austria
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2530,7 +2176,7 @@ SUMMARY:⏱️ FORMULA 1 QATAR AIRWAYS AUSTRIAN GRAND PRIX 2027 - Qualifyi
  ng
 DTSTART:20270710T140000Z
 DTEND:20270710T150000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884a2d3744ee
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2546,11 +2192,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqBG/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqBH/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqBJ/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqBM/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Austria
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2568,7 +2213,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 QATAR AIRWAYS AUSTRIAN GRAND PRIX 2027 - Race
 DTSTART:20270711T130000Z
 DTEND:20270711T150000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884a2d3744ef
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2584,11 +2229,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqBW/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqBX/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqBY/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqC2/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Austria
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2606,7 +2250,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 MSC CRUISES BELGIAN GRAND PRIX 2027 - Practice 1
 DTSTART:20270723T113000Z
 DTEND:20270723T123000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa884dc437915a
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2622,11 +2266,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssy1T/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssy2g/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssy2v/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssy3Z/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Belgium
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2644,7 +2287,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 MSC CRUISES BELGIAN GRAND PRIX 2027 - Practice 2
 DTSTART:20270723T150000Z
 DTEND:20270723T160000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa884dc437915b
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2660,11 +2303,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssy7K/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssy8g/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssy8L/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssybf/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Belgium
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2682,7 +2324,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 MSC CRUISES BELGIAN GRAND PRIX 2027 - Practice 3
 DTSTART:20270724T103000Z
 DTEND:20270724T113000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa884dc437915c
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2698,11 +2340,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssyfn/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssyfR/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssygd/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssyhf/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Belgium
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2720,7 +2361,7 @@ BEGIN:VEVENT
 SUMMARY:⏱️ FORMULA 1 MSC CRUISES BELGIAN GRAND PRIX 2027 - Qualifying
 DTSTART:20270724T140000Z
 DTEND:20270724T150000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa884dc437915d
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2736,11 +2377,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssykW/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssyll/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssylJ/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssyn6/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Belgium
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2758,7 +2398,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 MSC CRUISES BELGIAN GRAND PRIX 2027 - Race
 DTSTART:20270725T130000Z
 DTEND:20270725T150000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa884dc437915e
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2774,11 +2414,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssyrf/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssyrD/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssys6/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssysV/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Belgium
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2796,7 +2435,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 ARAMCO HUNGARIAN GRAND PRIX 2027 - Practice 1
 DTSTART:20270730T113000Z
 DTEND:20270730T123000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa884dc437915f
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2812,11 +2451,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssywL/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssywX/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssyxl/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssyyF/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Hungary
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2834,7 +2472,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 ARAMCO HUNGARIAN GRAND PRIX 2027 - Practice 2
 DTSTART:20270730T150000Z
 DTEND:20270730T160000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa884dc4379160
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2850,11 +2488,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssyCT/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssyDj/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssyDG/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssyFR/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Hungary
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2872,7 +2509,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 ARAMCO HUNGARIAN GRAND PRIX 2027 - Practice 3
 DTSTART:20270731T103000Z
 DTEND:20270731T113000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa884dc4379161
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2888,11 +2525,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssyJV/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssyKr/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssyKL/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssyLX/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Hungary
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2910,7 +2546,7 @@ BEGIN:VEVENT
 SUMMARY:⏱️ FORMULA 1 ARAMCO HUNGARIAN GRAND PRIX 2027 - Qualifying
 DTSTART:20270731T140000Z
 DTEND:20270731T150000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa884dc4379162
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2926,11 +2562,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssyR7/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssyRw/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssyS3/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssyT2/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Hungary
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2948,7 +2583,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 ARAMCO HUNGARIAN GRAND PRIX 2027 - Race
 DTSTART:20270801T130000Z
 DTEND:20270801T150000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa884dc4379163
 SEQUENCE:0
 CLASS:PUBLIC
@@ -2964,11 +2599,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssyXs/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssyXQ/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssyYd/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssz13/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Hungary
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -2987,7 +2621,7 @@ SUMMARY:⏱️ FORMULA 1 PIRELLI GRAN PREMIO D'ITALIA 2027 - Sprint Qualif
  ication
 DTSTART:20270903T143000Z
 DTEND:20270903T151400Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa884dc4379165
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3003,11 +2637,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sszbP/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sszc6/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sszcn/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sszdj/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Italy
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3025,7 +2658,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 PIRELLI GRAN PREMIO D'ITALIA 2027 - Practice 1
 DTSTART:20270903T103000Z
 DTEND:20270903T113000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa884dc4379164
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3041,11 +2674,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssz5w/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssz68/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssz6s/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssz7G/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Italy
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3063,7 +2695,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 PIRELLI GRAN PREMIO D'ITALIA 2027 - Sprint Race
 DTSTART:20270904T100000Z
 DTEND:20270904T110000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa884dc4379166
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3079,11 +2711,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sszhs/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sszhL/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sszj6/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sszkw/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Italy
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3101,7 +2732,7 @@ BEGIN:VEVENT
 SUMMARY:⏱️ FORMULA 1 PIRELLI GRAN PREMIO D'ITALIA 2027 - Qualifying
 DTSTART:20270904T140000Z
 DTEND:20270904T150000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa884dc4379167
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3117,11 +2748,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sszph/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sszpC/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sszpX/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sszr1/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Italy
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3139,7 +2769,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 PIRELLI GRAN PREMIO D'ITALIA 2027 - Race
 DTSTART:20270905T130000Z
 DTEND:20270905T150000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa884dc4379168
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3155,11 +2785,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sszv4/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sszvv/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sszvR/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sszwW/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Italy
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3177,7 +2806,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA  2027 - Practice 1
 DTSTART:20270910T113000Z
 DTEND:20270910T123000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad26c754aa884a2d374227
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3193,11 +2822,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snfkK/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snfkS/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snfl6/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snflF/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Spain
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3215,7 +2843,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA  2027 - Practice 3
 DTSTART:20270911T103000Z
 DTEND:20270911T113000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad26c754aa884a2d374229
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3231,11 +2859,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snfq9/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snfqh/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snfqs/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snfqZ/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Spain
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3253,7 +2880,7 @@ BEGIN:VEVENT
 SUMMARY:⏱️ FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA  2027 - Qualifying
 DTSTART:20270911T140000Z
 DTEND:20270911T150000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad26c754aa884a2d37422a
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3269,11 +2896,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snfsv/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snfsJ/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snfsR/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snftM/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Spain
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3292,7 +2918,7 @@ SUMMARY:🏎 FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2027 - Practice
   1
 DTSTART:20270924T083000Z
 DTEND:20270924T093000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766f5
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3308,11 +2934,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqCr/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqCs/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqCt/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqCx/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Azerbaijan
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3330,7 +2955,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA  2027 - Race
 DTSTART:20270912T130000Z
 DTEND:20270912T150000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884a2d3744f0
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3346,11 +2971,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqCb/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqCc/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqCd/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqCh/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Spain
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3369,7 +2993,7 @@ SUMMARY:🏎 FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2027 - Practice
   2
 DTSTART:20270924T120000Z
 DTEND:20270924T130000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766f6
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3385,11 +3009,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqCH/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqCJ/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqCK/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqCN/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Azerbaijan
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3408,7 +3031,7 @@ SUMMARY:🏎 FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2027 - Practice
   3
 DTSTART:20270925T083000Z
 DTEND:20270925T093000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766f7
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3424,11 +3047,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqCX/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqCY/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqCZ/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqD3/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Azerbaijan
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3447,7 +3069,7 @@ SUMMARY:⏱️ FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2027 - Qualif
  ying
 DTSTART:20270925T120000Z
 DTEND:20270925T130000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766f8
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3463,11 +3085,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqDc/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqDd/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqDf/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqDj/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Azerbaijan
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3485,7 +3106,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2027 - Race
 DTSTART:20270926T110000Z
 DTEND:20270926T130000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766f9
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3501,11 +3122,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqDs/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqDt/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqDv/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqDy/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Azerbaijan
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3523,7 +3143,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 MSC CRUISES TURKISH GRAND PRIX 2027 - Practice 1
 DTSTART:20271001T103000Z
 DTEND:20271001T113000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e987e
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3539,11 +3159,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sszJd/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sszJt/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sszJH/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sszLG/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Turkey
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3561,7 +3180,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 MSC CRUISES TURKISH GRAND PRIX 2027 - Practice 2
 DTSTART:20271001T140000Z
 DTEND:20271001T150000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e987f
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3577,11 +3196,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sszP8/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sszPw/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sszPT/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sszRl/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Turkey
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3599,7 +3217,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 MSC CRUISES TURKISH GRAND PRIX 2027 - Practice 3
 DTSTART:20271002T093000Z
 DTEND:20271002T103000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9880
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3615,11 +3233,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sszV9/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sszVy/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sszVR/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sszX3/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Turkey
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3637,7 +3254,7 @@ BEGIN:VEVENT
 SUMMARY:⏱️ FORMULA 1 MSC CRUISES TURKISH GRAND PRIX 2027 - Qualifying
 DTSTART:20271002T130000Z
 DTEND:20271002T140000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9881
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3653,11 +3270,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sszZj/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sszZZ/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssB1k/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssB2w/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Turkey
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3675,7 +3291,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 MSC CRUISES TURKISH GRAND PRIX 2027 - Race
 DTSTART:20271003T120000Z
 DTEND:20271003T140000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9882
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3691,11 +3307,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssB5d/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssB5B/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssB5X/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssB6T/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Turkey
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3714,7 +3329,7 @@ SUMMARY:🏎 FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2027 - Prac
  tice 1
 DTSTART:20271008T093000Z
 DTEND:20271008T103000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9883
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3730,11 +3345,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssB8Q/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssB93/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssB9d/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssBbv/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Singapore
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3753,7 +3367,7 @@ SUMMARY:🏎 FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2027 - Prac
  tice 2
 DTSTART:20271008T130000Z
 DTEND:20271008T140000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9884
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3769,11 +3383,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssBdY/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssBfj/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssBfJ/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssBgL/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Singapore
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3792,7 +3405,7 @@ SUMMARY:🏎 FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2027 - Prac
  tice 3
 DTSTART:20271009T093000Z
 DTEND:20271009T103000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9885
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3808,11 +3421,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssBkj/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssBkC/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssBkX/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssBmf/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Singapore
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3831,7 +3443,7 @@ SUMMARY:⏱️ FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2027 - Qu
  alifying
 DTSTART:20271009T130000Z
 DTEND:20271009T140000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9886
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3847,11 +3459,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssBp6/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssBpp/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssBpN/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssBrG/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Singapore
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3869,7 +3480,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2027 - Race
 DTSTART:20271010T120000Z
 DTEND:20271010T140000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9887
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3885,11 +3496,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssBvy/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssBvQ/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssBwf/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssBxK/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Singapore
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3907,7 +3517,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 PIRELLI UNITED STATES GRAND PRIX 2027 - Practice 1
 DTSTART:20271022T173000Z
 DTEND:20271022T183000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9888
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3923,11 +3533,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssBC6/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssBCs/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssBCY/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssBFb/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United States
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3945,7 +3554,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 PIRELLI UNITED STATES GRAND PRIX 2027 - Practice 2
 DTSTART:20271022T210000Z
 DTEND:20271022T220000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9889
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3961,11 +3570,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssBHW/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssBJj/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssBJC/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssBKK/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United States
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -3983,7 +3591,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 PIRELLI UNITED STATES GRAND PRIX 2027 - Practice 3
 DTSTART:20271023T173000Z
 DTEND:20271023T183000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e988a
 SEQUENCE:0
 CLASS:PUBLIC
@@ -3999,11 +3607,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssBPd/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssBPD/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssBPV/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssBR7/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United States
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4022,7 +3629,7 @@ SUMMARY:⏱️ FORMULA 1 PIRELLI UNITED STATES GRAND PRIX 2027 - Qualifyin
  g
 DTSTART:20271023T210000Z
 DTEND:20271023T220000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e988b
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4038,11 +3645,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssBV6/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssBVq/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssBVN/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssBWX/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United States
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4060,7 +3666,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 PIRELLI UNITED STATES GRAND PRIX 2027 - Race
 DTSTART:20271024T200000Z
 DTEND:20271024T220000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e988c
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4076,11 +3682,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssBZM/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssC1g/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssC1z/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssC2J/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United States
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4099,7 +3704,7 @@ SUMMARY:🏎 FORMULA 1 GRAN PREMIO DE LA CIUDAD DE MÉXICO 2027 - Practice
   1
 DTSTART:20271029T173000Z
 DTEND:20271029T183000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad26c754aa884a2d37422b
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4115,11 +3720,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snfw6/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snfwd/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snfwq/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snfx2/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Mexico
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4138,7 +3742,7 @@ SUMMARY:🏎 FORMULA 1 GRAN PREMIO DE LA CIUDAD DE MÉXICO 2027 - Practice
   2
 DTSTART:20271029T210000Z
 DTEND:20271029T220000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad26c754aa884a2d37422c
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4154,11 +3758,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snfyd/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snfym/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snfyt/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snfyQ/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Mexico
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4177,7 +3780,7 @@ SUMMARY:🏎 FORMULA 1 GRAN PREMIO DE LA CIUDAD DE MÉXICO 2027 - Practice
   3
 DTSTART:20271030T173000Z
 DTEND:20271030T183000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad26c754aa884a2d37422d
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4193,11 +3796,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snfB5/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snfBh/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snfBr/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snfBS/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Mexico
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4216,7 +3818,7 @@ SUMMARY:⏱️ FORMULA 1 GRAN PREMIO DE LA CIUDAD DE MÉXICO 2027 - Qualif
  ying
 DTSTART:20271030T210000Z
 DTEND:20271030T220000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad26c754aa884a2d37422e
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4232,11 +3834,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snfCT/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snfCX/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snfD3/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snfDj/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Mexico
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4254,7 +3855,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 GRAN PREMIO DE LA CIUDAD DE MÉXICO 2027 - Race
 DTSTART:20271031T200000Z
 DTEND:20271031T220000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad347354aa884dc43766fa
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4270,11 +3871,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2snqDJ/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2snqDK/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snqDL/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2snqDP/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Mexico
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4293,7 +3893,7 @@ SUMMARY:🏎 FORMULA 1 HEINEKEN GRANDE PRÊMIO DE SÃO PAULO 2027 - Practi
  ce 1
 DTSTART:20271105T143000Z
 DTEND:20271105T153000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad434954aa8848aa190b74
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4309,11 +3909,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sp3hs/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sp3hy/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sp3hC/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sp3hT/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Brazil
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4332,7 +3931,7 @@ SUMMARY:⏱️ FORMULA 1 HEINEKEN GRANDE PRÊMIO DE SÃO PAULO 2027 - Spri
  nt Qualification
 DTSTART:20271105T183000Z
 DTEND:20271105T191400Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad434954aa8848aa190b75
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4348,11 +3947,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sp3jH/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sp3jP/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sp3jV/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sp3kc/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Brazil
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4371,7 +3969,7 @@ SUMMARY:🏁 FORMULA 1 HEINEKEN GRANDE PRÊMIO DE SÃO PAULO 2027 - Sprint
   Race
 DTSTART:20271106T140000Z
 DTEND:20271106T150000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad434954aa8848aa190b76
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4387,11 +3985,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sp3l3/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sp3l7/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sp3lb/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sp3lx/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Brazil
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4410,7 +4007,7 @@ SUMMARY:⏱️ FORMULA 1 HEINEKEN GRANDE PRÊMIO DE SÃO PAULO 2027 - Qual
  ifying
 DTSTART:20271106T180000Z
 DTEND:20271106T190000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad434954aa8848aa190b77
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4426,11 +4023,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sp3mz/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sp3mJ/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sp3mN/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sp3n5/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Brazil
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4448,7 +4044,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 HEINEKEN GRANDE PRÊMIO DE SÃO PAULO 2027 - Race
 DTSTART:20271107T170000Z
 DTEND:20271107T190000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6aad434954aa8848aa190b78
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4464,11 +4060,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2sp3nG/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2sp3nL/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sp3nS/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2sp3pf/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Brazil
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4486,7 +4081,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2027 - Practice 1
 DTSTART:20271119T003000Z
 DTEND:20271119T013000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e988d
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4502,11 +4097,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssCdN/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssCf5/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssCfr/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssCgN/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United States
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4524,7 +4118,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2027 - Practice 2
 DTSTART:20271119T040000Z
 DTEND:20271119T050000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e988e
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4540,11 +4134,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssCkJ/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssCl2/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssClv/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssCpM/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United States
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4562,7 +4155,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2027 - Practice 3
 DTSTART:20271120T003000Z
 DTEND:20271120T013000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e988f
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4578,11 +4171,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssCst/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssCsL/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssCsY/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssCvd/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United States
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4600,7 +4192,7 @@ BEGIN:VEVENT
 SUMMARY:⏱️ FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2027 - Qualifying
 DTSTART:20271120T040000Z
 DTEND:20271120T050000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9890
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4616,11 +4208,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssCyZ/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssCzd/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssCzy/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssCBW/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United States
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4638,7 +4229,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2027 - Race
 DTSTART:20271121T040000Z
 DTEND:20271121T060000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9891
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4654,11 +4245,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssCGs/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssCGQ/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssCHk/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssCJd/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United States
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4676,7 +4266,7 @@ BEGIN:VEVENT
 SUMMARY:🏎 FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2027 - Practice 1
 DTSTART:20271203T133000Z
 DTEND:20271203T143000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9892
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4692,11 +4282,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssCMj/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssCMH/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssCN9/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssCPc/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Qatar
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4715,7 +4304,7 @@ SUMMARY:⏱️ FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2027 - Sprint Qual
  ification
 DTSTART:20271203T173000Z
 DTEND:20271203T181400Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9893
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4731,11 +4320,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssCRV/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssCSj/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssCSt/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssCTC/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Qatar
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4753,7 +4341,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2027 - Sprint Race
 DTSTART:20271204T140000Z
 DTEND:20271204T150000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9894
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4769,11 +4357,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssCYc/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssCYF/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssCZ2/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssD17/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Qatar
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4791,7 +4378,7 @@ BEGIN:VEVENT
 SUMMARY:⏱️ FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2027 - Qualifying
 DTSTART:20271204T180000Z
 DTEND:20271204T190000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9895
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4807,11 +4394,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssD4r/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssD4F/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssD53/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssD5P/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Qatar
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4829,7 +4415,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2027 - Race
 DTSTART:20271205T160000Z
 DTEND:20271205T180000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9896
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4845,11 +4431,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssD9L/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssDb6/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssDbs/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssDdd/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:Qatar
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4868,7 +4453,7 @@ SUMMARY:🏎 FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2027 - Practice
   1
 DTSTART:20271210T093000Z
 DTEND:20271210T103000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9897
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4884,11 +4469,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssDhP/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssDj3/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssDjt/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssDl5/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United Arab Emirates
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4907,7 +4491,7 @@ SUMMARY:⏱️ FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2027 - Sprint
   Qualification
 DTSTART:20271210T133000Z
 DTEND:20271210T141400Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9898
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4923,11 +4507,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssDpQ/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssDq8/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssDqt/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssDrj/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United Arab Emirates
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4946,7 +4529,7 @@ SUMMARY:🏁 FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2027 - Sprint R
  ace
 DTSTART:20271211T100000Z
 DTEND:20271211T110000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e9899
 SEQUENCE:0
 CLASS:PUBLIC
@@ -4962,11 +4545,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssDtz/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssDtR/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssDv9/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssDvX/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United Arab Emirates
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -4985,7 +4567,7 @@ SUMMARY:⏱️ FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2027 - Qualif
  ying
 DTSTART:20271211T140000Z
 DTEND:20271211T150000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e989a
 SEQUENCE:0
 CLASS:PUBLIC
@@ -5001,11 +4583,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssDyr/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssDyC/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssDyP/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssDzZ/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United Arab Emirates
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -5023,7 +4604,7 @@ BEGIN:VEVENT
 SUMMARY:🏁 FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2027 - Race
 DTSTART:20271212T130000Z
 DTEND:20271212T150000Z
-DTSTAMP:00010101T000000Z
+DTSTAMP:20261221T044402Z
 UID:6ab137d854aa88b4fa2e989b
 SEQUENCE:0
 CLASS:PUBLIC
@@ -5039,11 +4620,10 @@ DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insi
  cal.f1.com/f/2ssDF4/2jVnk\n\nFollow us on Instagram\nhttps://cal.f1.com/f/
  2ssDFr/2jVnk\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2ssDFN/2jVnk\n\n
  Manage my ECAL\nhttps://cal.f1.com/f/2ssDHt/2jVnk\n\n
-LAST-MODIFIED:00010101T000000Z
+LAST-MODIFIED:20261221T044402Z
 LOCATION:United Arab Emirates
 PRIORITY:5
 TRANSP:TRANSPARENT
-X-ECAL-SCHEDULE:
 X-ECAL-SCHEDULE:63ed7ad74c410f0d70162e92
 X-MICROSOFT-CDO-IMPORTANCE:1
 BEGIN:VALARM
@@ -6689,7 +6269,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Leganés  (4-1)
 DTSTART:20260728T160000Z
 DTEND:20260728T180000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5958714-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -6708,7 +6288,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Fiorentina  (2-2)
 DTSTART:20260801T160000Z
 DTEND:20260801T180000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5909892-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -6729,7 +6309,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Ferencváros - Real Madrid  (1-2)
 DTSTART:20260808T170000Z
 DTEND:20260808T190000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5970397-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -6749,7 +6329,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Deportivo A Coruña - Real Madrid  (0-1)
 DTSTART:20260812T190000Z
 DTEND:20260812T210000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5962500-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -6770,7 +6350,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Schalke 04 - Real Madrid  (0-3)
 DTSTART:20260816T150000Z
 DTEND:20260816T170000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5979020-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -6790,7 +6370,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Espanyol - Real Madrid  (1-2)
 DTSTART:20260822T193000Z
 DTEND:20260822T213000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868025-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -6811,7 +6391,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Real Sociedad  (4-1)
 DTSTART:20260826T190000Z
 DTEND:20260826T210000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868018-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -6832,7 +6412,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Málaga  (4-0)
 DTSTART:20260830T150000Z
 DTEND:20260830T170000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868038-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -6853,7 +6433,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Betis - Real Madrid  (1-0)
 DTSTART:20260904T190000Z
 DTEND:20260904T210000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868043-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -6874,7 +6454,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Inter  (2-1)
 DTSTART:20260908T190000Z
 DTEND:20260908T210000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:6106242-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -6895,7 +6475,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Rayo Vallecano  (4-1)
 DTSTART:20260912T190000Z
 DTEND:20260912T210000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868057-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -6916,7 +6496,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Elche - Real Madrid  (2-3)
 DTSTART:20260915T193000Z
 DTEND:20260915T213000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868065-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -6937,7 +6517,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Atlético Madrid - Real Madrid  (2-1)
 DTSTART:20260920T141500Z
 DTEND:20260920T161500Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868072-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -6958,7 +6538,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Villarreal  (1-0)
 DTSTART:20261010T190000Z
 DTEND:20261010T210000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868089-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -6979,7 +6559,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Roma - Real Madrid  (3-4)
 DTSTART:20261014T190000Z
 DTEND:20261014T210000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:6106274-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7000,7 +6580,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Sevilla  (4-1)
 DTSTART:20261018T190000Z
 DTEND:20261018T210000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868098-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7021,7 +6601,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - RB Leipzig  (4-1)
 DTSTART:20261021T190000Z
 DTEND:20261021T210000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:6106244-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7042,7 +6622,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Barcelona - Real Madrid  (1-2)
 DTSTART:20261025T200000Z
 DTEND:20261025T220000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868105-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7062,7 +6642,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Racing Santander - Real Madrid  (0-3)
 DTSTART:20261101T151500Z
 DTEND:20261101T171500Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868118-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7083,7 +6663,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ AEK Athens - Real Madrid  (2-3)
 DTSTART:20261104T174500Z
 DTEND:20261104T194500Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:6106401-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7103,7 +6683,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Valencia - Real Madrid  (0-3)
 DTSTART:20261107T200000Z
 DTEND:20261107T220000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868129-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7123,7 +6703,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Celta Vigo  (2-1)
 DTSTART:20261121T200000Z
 DTEND:20261121T220000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868139-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7144,7 +6724,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - PSV Eindhoven  (5-1)
 DTSTART:20261124T200000Z
 DTEND:20261124T220000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:6106243-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7165,7 +6745,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Deportivo Alavés  (1-2)
 DTSTART:20261128T200000Z
 DTEND:20261128T220000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868148-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7186,7 +6766,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Sociedad - Real Madrid  (0-4)
 DTSTART:20261202T180000Z
 DTEND:20261202T200000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868239-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7207,7 +6787,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Athletic Club - Real Madrid  (1-1)
 DTSTART:20261206T151500Z
 DTEND:20261206T171500Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868152-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7228,7 +6808,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Arsenal - Real Madrid  (2-4)
 DTSTART:20261209T200000Z
 DTEND:20261209T220000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:6106258-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7248,7 +6828,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Osasuna  (5-0)
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868168-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7269,7 +6849,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Ávila - Real Madrid  (1-3)
 DTSTART:20261217T200000Z
 DTEND:20261217T220000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:1000025098-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7286,10 +6866,10 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽️ Deportivo A Coruña - Real Madrid
+SUMMARY:⚽️ Deportivo A Coruña - Real Madrid  (0-3)
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868174-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7310,7 +6890,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Getafe
 DTSTART:20270103T151500Z
 DTEND:20270103T171500Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868188-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7331,7 +6911,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ CE Europa - Real Madrid
 DTSTART:20270106T000000Z
 DTEND:20270106T020000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:1000026248-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7351,7 +6931,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Levante
 DTSTART:20270109T200000Z
 DTEND:20270109T220000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868198-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7372,7 +6952,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Málaga - Real Madrid
 DTSTART:20270117T140000Z
 DTEND:20270117T160000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868207-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7392,7 +6972,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - LASK
 DTSTART:20270119T200000Z
 DTEND:20270119T220000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:6106245-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7413,7 +6993,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Real Betis
 DTSTART:20270124T140000Z
 DTEND:20270124T160000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868218-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7433,7 +7013,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Shakhtar Donetsk - Real Madrid
 DTSTART:20270127T200000Z
 DTEND:20270127T220000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:6106334-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7453,7 +7033,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Rayo Vallecano - Real Madrid
 DTSTART:20270131T140000Z
 DTEND:20270131T160000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868228-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7473,7 +7053,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Sociedad - Real Madrid
 DTSTART:20270203T190000Z
 DTEND:20270203T210000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:6019526-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7494,7 +7074,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Athletic Club
 DTSTART:20270214T140000Z
 DTEND:20270214T160000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868246-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7514,7 +7094,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Sevilla - Real Madrid
 DTSTART:20270221T140000Z
 DTEND:20270221T160000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868259-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7534,7 +7114,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Valencia
 DTSTART:20270228T140000Z
 DTEND:20270228T160000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868269-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7554,7 +7134,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Villarreal - Real Madrid
 DTSTART:20270307T140000Z
 DTEND:20270307T160000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868280-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7574,7 +7154,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Espanyol
 DTSTART:20270314T140000Z
 DTEND:20270314T160000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868290-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7594,7 +7174,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Celta Vigo - Real Madrid
 DTSTART:20270321T140000Z
 DTEND:20270321T160000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868292-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7614,7 +7194,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Atlético Madrid
 DTSTART:20270404T130000Z
 DTEND:20270404T150000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868309-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7634,7 +7214,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Osasuna - Real Madrid
 DTSTART:20270411T130000Z
 DTEND:20270411T150000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868315-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7654,7 +7234,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Getafe - Real Madrid
 DTSTART:20270418T130000Z
 DTEND:20270418T150000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868327-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7674,7 +7254,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Elche
 DTSTART:20270421T130000Z
 DTEND:20270421T150000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868337-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7694,7 +7274,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Levante - Real Madrid
 DTSTART:20270502T130000Z
 DTEND:20270502T150000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868347-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7714,7 +7294,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Barcelona
 DTSTART:20270509T130000Z
 DTEND:20270509T150000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868358-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7734,7 +7314,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Racing Santander
 DTSTART:20270516T130000Z
 DTEND:20270516T150000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868368-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7754,7 +7334,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Deportivo Alavés - Real Madrid
 DTSTART:20270523T130000Z
 DTEND:20270523T150000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868371-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7774,7 +7354,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid - Deportivo A Coruña
 DTSTART:20270530T130000Z
 DTEND:20270530T150000Z
-DTSTAMP:20261219T062835Z
+DTSTAMP:20261220T214241Z
 UID:5868389-8633@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7794,7 +7374,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Hércules - Real Murcia  (1-2)
 DTSTART:20260829T193000Z
 DTEND:20260829T213000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883624-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7814,7 +7394,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - CD Teruel  (4-0)
 DTSTART:20260906T161500Z
 DTEND:20260906T181500Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883632-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7834,7 +7414,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Atlético Madrileño - Real Murcia  (4-0)
 DTSTART:20260913T183000Z
 DTEND:20260913T203000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883640-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7854,7 +7434,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - CE Europa  (2-1)
 DTSTART:20260919T143000Z
 DTEND:20260919T163000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883653-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7874,7 +7454,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - Gimnàstic  (2-0)
 DTSTART:20261004T100000Z
 DTEND:20261004T120000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883673-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7894,7 +7474,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Cartagena - Real Murcia  (1-0)
 DTSTART:20261007T183000Z
 DTEND:20261007T203000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883662-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7914,7 +7494,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Rayo Majadahonda - Real Murcia  (0-1)
 DTSTART:20261011T164500Z
 DTEND:20261011T184500Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883684-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7934,7 +7514,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - Real Zaragoza  (0-0)
 DTSTART:20261018T161500Z
 DTEND:20261018T181500Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883694-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7954,7 +7534,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Juventud Torremolinos CF - Real Murcia  (1-0)
 DTSTART:20261024T110000Z
 DTEND:20261024T130000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883706-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7975,7 +7555,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Antequera - Real Murcia  (0-1)
 DTSTART:20261101T110000Z
 DTEND:20261101T130000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883708-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -7995,7 +7575,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - Algeciras  (1-1)
 DTSTART:20261108T193000Z
 DTEND:20261108T213000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883723-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8015,7 +7595,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - Alcorcón  (1-2)
 DTSTART:20261115T174500Z
 DTEND:20261115T194500Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883734-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8035,7 +7615,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Madrid Castilla - Real Murcia  (0-2)
 DTSTART:20261120T201500Z
 DTEND:20261120T221500Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883743-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8055,7 +7635,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - Sant Andreu  (0-2)
 DTSTART:20261129T193000Z
 DTEND:20261129T213000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883754-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8075,7 +7655,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ SD Huesca - Real Murcia  (3-1)
 DTSTART:20261206T171500Z
 DTEND:20261206T191500Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883761-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8095,7 +7675,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - Real Jaén  (3-1)
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883773-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8115,7 +7695,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ UD Ibiza - Real Murcia  (1-2)
 DTSTART:20261218T201500Z
 DTEND:20261218T221500Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883785-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8135,7 +7715,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - Villarreal B
 DTSTART:20270104T201500Z
 DTEND:20270104T221500Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883793-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8155,7 +7735,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - CDA Águilas FC
 DTSTART:20270110T000000Z
 DTEND:20270110T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883803-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8175,7 +7755,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Zaragoza - Real Murcia
 DTSTART:20270117T000000Z
 DTEND:20270117T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883817-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8195,7 +7775,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - Atlético Madrileño
 DTSTART:20270124T000000Z
 DTEND:20270124T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883822-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8215,7 +7795,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ CE Europa - Real Murcia
 DTSTART:20270131T000000Z
 DTEND:20270131T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883831-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8235,7 +7815,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - Real Madrid Castilla
 DTSTART:20270206T000000Z
 DTEND:20270206T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883842-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8255,7 +7835,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - Juventud Torremolinos CF
 DTSTART:20270214T000000Z
 DTEND:20270214T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883854-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8276,7 +7856,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Algeciras - Real Murcia
 DTSTART:20270221T000000Z
 DTEND:20270221T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883859-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8296,7 +7876,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - Cartagena
 DTSTART:20270228T000000Z
 DTEND:20270228T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883874-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8316,7 +7896,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Sant Andreu - Real Murcia
 DTSTART:20270307T000000Z
 DTEND:20270307T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883884-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8336,7 +7916,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - UD Ibiza
 DTSTART:20270314T000000Z
 DTEND:20270314T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883895-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8356,7 +7936,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ CDA Águilas FC - Real Murcia
 DTSTART:20270321T000000Z
 DTEND:20270321T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883898-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8376,7 +7956,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - Hércules
 DTSTART:20270328T000000Z
 DTEND:20270328T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883915-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8396,7 +7976,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ CD Teruel - Real Murcia
 DTSTART:20270404T000000Z
 DTEND:20270404T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883924-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8416,7 +7996,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Alcorcón - Real Murcia
 DTSTART:20270411T000000Z
 DTEND:20270411T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883929-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8436,7 +8016,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - Antequera
 DTSTART:20270418T000000Z
 DTEND:20270418T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883941-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8456,7 +8036,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Jaén - Real Murcia
 DTSTART:20270425T000000Z
 DTEND:20270425T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883954-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8476,7 +8056,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - Rayo Majadahonda
 DTSTART:20270502T000000Z
 DTEND:20270502T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883962-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8496,7 +8076,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Villarreal B - Real Murcia
 DTSTART:20270509T000000Z
 DTEND:20270509T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883977-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8516,7 +8096,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Real Murcia - SD Huesca
 DTSTART:20270516T000000Z
 DTEND:20270516T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883982-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8536,7 +8116,7 @@ BEGIN:VEVENT
 SUMMARY:⚽️ Gimnàstic - Real Murcia
 DTSTART:20270523T000000Z
 DTEND:20270523T020000Z
-DTSTAMP:20261220T170104Z
+DTSTAMP:20261221T044403Z
 UID:5883992-8392@fotmob.com
 SEQUENCE:0
 CLASS:PUBLIC
@@ -8556,10 +8136,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Río Breogán
 DTSTART:20260829T180000Z
 DTEND:20260829T200000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:null@realmadrid.com
 DESCRIPTION:Friendlies
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Pabellón Municipal de Deportes (Pontevedra)
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -8572,10 +8152,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Kosner Baskonia
 DTSTART:20260905T180000Z
 DTEND:20260905T200000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:null@realmadrid.com
 DESCRIPTION:Friendlies
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Palacio de los Deportes de León
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -8588,10 +8168,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 La Laguna Tenerife - Real Madrid
 DTSTART:20260911T180000Z
 DTEND:20260911T200000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:null@realmadrid.com
 DESCRIPTION:Friendlies
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Pabellón Sergio Scariolo (Marbella)
 STATUS:CONFIRMED
 END:VEVENT
@@ -8599,10 +8179,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Unicaja - Real Madrid
 DTSTART:20260912T170000Z
 DTEND:20260912T190000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:null@realmadrid.com
 DESCRIPTION:Friendlies
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Palacio José Mª Martín Carpena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -8615,10 +8195,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Dubai Basketball - Real Madrid
 DTSTART:20260918T170000Z
 DTEND:20260918T190000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:2@realmadrid.com
 DESCRIPTION:EuroLeague Super Cup
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Desconocido/Unknown
 STATUS:CONFIRMED
 END:VEVENT
@@ -8626,10 +8206,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Olympiacos Piraeus - Real Madrid
 DTSTART:20260919T170000Z
 DTEND:20260919T190000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:3@realmadrid.com
 DESCRIPTION:EuroLeague Super Cup
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Desconocido/Unknown
 STATUS:CONFIRMED
 END:VEVENT
@@ -8637,10 +8217,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Dubai Basketball - Real Madrid
 DTSTART:20260924T160000Z
 DTEND:20260924T180000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:1@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Coca-Cola Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8648,10 +8228,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Unicaja
 DTSTART:20260927T170000Z
 DTEND:20260927T190000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:9@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8659,10 +8239,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Anadolu Efes Istanbul - Real Madrid
 DTSTART:20260929T170000Z
 DTEND:20260929T190000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:12@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Sinan Erdem Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8670,10 +8250,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Hapoel IBI Tel Aviv - Real Madrid
 DTSTART:20261001T160000Z
 DTEND:20261001T180000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:21@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Shlomo Group Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8681,10 +8261,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Monbus Obradoiro - Real Madrid
 DTSTART:20261004T103000Z
 DTEND:20261004T123000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:15@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Multiusos Fontes do Sar
 STATUS:CONFIRMED
 END:VEVENT
@@ -8692,10 +8272,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Partizan Mozzart Bet Belgrade
 DTSTART:20261008T184500Z
 DTEND:20261008T204500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:36@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8703,10 +8283,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Kids and Us Manresa
 DTSTART:20261011T100000Z
 DTEND:20261011T120000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:23@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8714,10 +8294,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Armani Olimpia Milan - Real Madrid
 DTSTART:20261013T183000Z
 DTEND:20261013T203000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:44@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Mediolanum Forum di Assago
 STATUS:CONFIRMED
 END:VEVENT
@@ -8725,10 +8305,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - LDLC ASVEL Villeurbanne
 DTSTART:20261015T190000Z
 DTEND:20261015T210000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:54@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8736,10 +8316,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Surne Bilbao Basket
 DTSTART:20261018T103000Z
 DTEND:20261018T123000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:33@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8747,10 +8327,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Maccabi Rapyd Tel Aviv - Real Madrid
 DTSTART:20261022T180500Z
 DTEND:20261022T200500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:63@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Menora Mivtachim Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8758,10 +8338,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 iLERNA Lleida - Real Madrid
 DTSTART:20261025T180000Z
 DTEND:20261025T200000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:45@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Pabellón Barris Nord
 STATUS:CONFIRMED
 END:VEVENT
@@ -8769,10 +8349,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Kosner Baskonia - Real Madrid
 DTSTART:20261027T200000Z
 DTEND:20261027T220000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:76@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Fernando Buesa Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8780,10 +8360,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Fenerbahce Tarfin Istanbul
 DTSTART:20261029T194500Z
 DTEND:20261029T214500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:83@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8791,10 +8371,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Recoletas Salud San Pablo Burgos
 DTSTART:20261101T113000Z
 DTEND:20261101T133000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:51@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8802,10 +8382,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Panathinaikos AKTOR Athens
 DTSTART:20261104T194500Z
 DTEND:20261104T214500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:92@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8813,10 +8393,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - UCAM Murcia
 DTSTART:20261108T180000Z
 DTEND:20261108T200000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:63@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8824,10 +8404,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Crvena Zvezda Meridianbet Belgrade
 DTSTART:20261112T200000Z
 DTEND:20261112T220000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:107@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8835,10 +8415,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Kosner Baskonia - Real Madrid
 DTSTART:20261115T180000Z
 DTEND:20261115T200000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:72@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Fernando Buesa Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8846,10 +8426,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Besiktas Istanbul - Real Madrid
 DTSTART:20261118T170000Z
 DTEND:20261118T190000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:120@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Sinan Erdem Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8857,10 +8437,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Olympiacos Piraeus - Real Madrid
 DTSTART:20261120T191500Z
 DTEND:20261120T211500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:128@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Peace Friendship Stadium
 STATUS:CONFIRMED
 END:VEVENT
@@ -8868,10 +8448,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Asisa Joventut
 DTSTART:20261122T180000Z
 DTEND:20261122T200000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:81@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8879,10 +8459,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Zalgiris Kaunas
 DTSTART:20261125T194500Z
 DTEND:20261125T214500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:140@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8890,10 +8470,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Barça
 DTSTART:20261203T194500Z
 DTEND:20261203T214500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:145@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8901,10 +8481,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - MoraBanc Andorra
 DTSTART:20261206T113000Z
 DTEND:20261206T133000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:87@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8912,10 +8492,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Leyma Coruña - Real Madrid
 DTSTART:20261208T160000Z
 DTEND:20261208T180000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:93@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Coliseum A Coruña
 STATUS:CONFIRMED
 END:VEVENT
@@ -8923,10 +8503,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 París Basketball - Real Madrid
 DTSTART:20261210T194500Z
 DTEND:20261210T214500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:155@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Adidas Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8934,10 +8514,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Río Breogán - Real Madrid
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:100@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Pazo Provincial dos Deportes
 STATUS:CONFIRMED
 END:VEVENT
@@ -8945,10 +8525,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - FC Bayern Munich
 DTSTART:20261215T194500Z
 DTEND:20261215T214500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:166@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8956,10 +8536,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Valencia Basket
 DTSTART:20261217T194500Z
 DTEND:20261217T214500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:174@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 END:VEVENT
@@ -8967,26 +8547,21 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Casademont Zaragoza - Real Madrid
 DTSTART:20261220T180000Z
 DTEND:20261220T200000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:117@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Pabellón Príncipe Felipe (Zaragoza)
 STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Casademont Zaragoza - Real Madrid
-TRIGGER;VALUE=DURATION:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⛹🏀 Virtus Bologna - Real Madrid
 DTSTART:20261222T193000Z
 DTEND:20261222T213000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:185@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Futurshow Station
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -8999,10 +8574,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Barça - Real Madrid
 DTSTART:20261227T200000Z
 DTEND:20261227T220000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:126@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Palau Blaugrana
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9015,10 +8590,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Dubai Basketball
 DTSTART:20261229T200000Z
 DTEND:20261229T220000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:195@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9031,10 +8606,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - La Laguna Tenerife
 DTSTART:20270102T200000Z
 DTEND:20270102T220000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:134@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9047,10 +8622,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Valencia Basket - Real Madrid
 DTSTART:20270104T190000Z
 DTEND:20270104T210000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:141@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Roig Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9063,10 +8638,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Olympiacos Piraeus
 DTSTART:20270107T194500Z
 DTEND:20270107T214500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:210@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9079,10 +8654,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - FIATC Girona
 DTSTART:20270110T113000Z
 DTEND:20270110T133000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:146@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9095,10 +8670,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Crvena Zvezda Meridianbet Belgrade - Real Madrid
 DTSTART:20270112T190000Z
 DTEND:20270112T210000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:213@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Belgrado Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9111,10 +8686,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Anadolu Efes Istanbul
 DTSTART:20270114T194500Z
 DTEND:20270114T214500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:225@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9127,10 +8702,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Recoletas Salud San Pablo Burgos - Real Madrid
 DTSTART:20270116T183000Z
 DTEND:20270116T203000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:155@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Multiusos Coliseum Burgos
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9143,10 +8718,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Maccabi Rapyd Tel Aviv
 DTSTART:20270121T194500Z
 DTEND:20270121T214500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:236@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9159,10 +8734,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Leyma Coruña
 DTSTART:20270124T110000Z
 DTEND:20270124T130000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:166@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9175,10 +8750,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Fenerbahce Tarfin Istanbul - Real Madrid
 DTSTART:20270129T174500Z
 DTEND:20270129T194500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:246@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Fenerbahce Ulker Sports Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9191,10 +8766,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 UCAM Murcia - Real Madrid
 DTSTART:20270131T180000Z
 DTEND:20270131T200000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:180@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Palacio de los Deportes de Murcia
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9207,10 +8782,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Partizan Mozzart Bet Belgrade - Real Madrid
 DTSTART:20270202T194500Z
 DTEND:20270202T214500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:256@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Aleksandar Nikolic Hall
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9223,10 +8798,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - París Basketball
 DTSTART:20270204T194500Z
 DTEND:20270204T214500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:264@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9239,10 +8814,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Kosner Baskonia
 DTSTART:20270207T180000Z
 DTEND:20270207T200000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:189@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9255,10 +8830,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Zalgiris Kaunas - Real Madrid
 DTSTART:20270212T180000Z
 DTEND:20270212T200000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:279@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Zalgiris Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9271,10 +8846,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Kids and Us Manresa - Real Madrid
 DTSTART:20270214T180000Z
 DTEND:20270214T200000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:198@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Pabellón Nou Congost
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9287,10 +8862,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Barça - Real Madrid
 DTSTART:20270305T193000Z
 DTEND:20270305T213000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:289@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Palau Blaugrana
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9303,10 +8878,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Monbus Obradoiro
 DTSTART:20270307T170000Z
 DTEND:20270307T190000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:206@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9319,10 +8894,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Hapoel IBI Tel Aviv
 DTSTART:20270309T194500Z
 DTEND:20270309T214500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:298@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9335,10 +8910,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Virtus Bologna
 DTSTART:20270311T194500Z
 DTEND:20270311T214500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:305@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9351,10 +8926,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Valencia Basket
 DTSTART:20270314T180000Z
 DTEND:20270314T200000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:216@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9367,10 +8942,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Kosner Baskonia
 DTSTART:20270318T194500Z
 DTEND:20270318T214500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:315@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9383,10 +8958,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 FIATC Girona - Real Madrid
 DTSTART:20270321T180000Z
 DTEND:20270321T200000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:225@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Pavelló Girona-Fontajau
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9399,10 +8974,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 FC Bayern Munich - Real Madrid
 DTSTART:20270324T190000Z
 DTEND:20270324T210000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:329@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Audi Dome
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9415,10 +8990,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Besiktas Istanbul
 DTSTART:20270326T194500Z
 DTEND:20270326T214500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:340@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9431,10 +9006,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Barça
 DTSTART:20270328T170000Z
 DTEND:20270328T190000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:234@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9447,10 +9022,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Valencia Basket - Real Madrid
 DTSTART:20270401T183000Z
 DTEND:20270401T203000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:346@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Roig Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9463,10 +9038,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Asisa Joventut - Real Madrid
 DTSTART:20270404T150000Z
 DTEND:20270404T170000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:241@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Palau Olímpic de Badalona
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9479,10 +9054,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Armani Olimpia Milan
 DTSTART:20270406T184500Z
 DTEND:20270406T204500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:358@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9495,10 +9070,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 LDLC ASVEL Villeurbanne - Real Madrid
 DTSTART:20270408T180000Z
 DTEND:20270408T200000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:362@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Astroballe
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9511,10 +9086,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 La Laguna Tenerife - Real Madrid
 DTSTART:20270411T170000Z
 DTEND:20270411T190000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:252@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Pabellón Santiago Martín de La Laguna
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9527,10 +9102,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Panathinaikos AKTOR Athens - Real Madrid
 DTSTART:20270415T181500Z
 DTEND:20270415T201500Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:375@realmadrid.com
 DESCRIPTION:Euroleague
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Telekom Center Athens
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9543,10 +9118,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Río Breogán
 DTSTART:20270418T103000Z
 DTEND:20270418T123000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:258@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9559,10 +9134,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - iLERNA Lleida
 DTSTART:20270425T103000Z
 DTEND:20270425T123000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:267@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9575,10 +9150,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Surne Bilbao Basket - Real Madrid
 DTSTART:20270502T170000Z
 DTEND:20270502T190000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:279@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Bilbao Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9591,10 +9166,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Unicaja - Real Madrid
 DTSTART:20270509T170000Z
 DTEND:20270509T190000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:288@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Palacio José Mª Martín Carpena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9607,10 +9182,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 Real Madrid - Casademont Zaragoza
 DTSTART:20270516T103000Z
 DTEND:20270516T123000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:294@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Movistar Arena
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -9623,10 +9198,10 @@ BEGIN:VEVENT
 SUMMARY:⛹🏀 MoraBanc Andorra - Real Madrid
 DTSTART:20270520T220000Z
 DTEND:20270521T000000Z
-DTSTAMP:20261220T163132Z
+DTSTAMP:20261221T035817Z
 UID:298@realmadrid.com
 DESCRIPTION:Liga Endesa
-LAST-MODIFIED:20261220T163132Z
+LAST-MODIFIED:20261221T035817Z
 LOCATION:Poliesportiu d'Andorra
 STATUS:CONFIRMED
 END:VEVENT
